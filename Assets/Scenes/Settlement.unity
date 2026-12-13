@@ -252,21 +252,21 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1799faa752e95f1cb0f07635ed45b369, type: 3}
   m_Name:
   m_EditorClassIdentifier:
-  startingGrain: 24
-  startingPeasants: 4
-  startingWarriors: 3
-  daySeconds: 30
-  grainPerPeasant: 7
-  grainPerResident: 1
-  peasantCost: 6
-  peasantSeconds: 3
-  warriorCost: 6
-  warriorSeconds: 2.5
-  peacefulCycles: 3
-  raidIntervalDays: 1
-  firstRaidEnemies: 1
-  enemyGrowth: 1
-  raidsToWin: 10
+  _startingGrain: 24
+  _startingPeasants: 4
+  _startingWarriors: 3
+  _dayDurationSeconds: 30
+  _grainPerPeasant: 7
+  _grainPerResident: 1
+  _peasantCost: 6
+  _peasantHireSeconds: 3
+  _warriorCost: 6
+  _warriorHireSeconds: 2.5
+  _peacefulCycles: 3
+  _raidIntervalDays: 1
+  _firstRaidEnemies: 1
+  _extraEnemiesPerRaid: 1
+  _raidsToWin: 10
 --- !u!82 &1004
 AudioSource:
   m_ObjectHideFlags: 0
@@ -321,14 +321,14 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 91cd4b0dad7f51ce8eb8d1041d5d5650, type: 3}
   m_Name:
   m_EditorClassIdentifier:
-  game: {fileID: 1003}
-  source: {fileID: 1004}
-  click: {fileID: 8300000, guid: 62470256239e5d4eb5ad614a1ea3734d, type: 3}
-  harvest: {fileID: 8300000, guid: 0fc2c4761df4564d86cb8ee3dd9723bc, type: 3}
-  raid: {fileID: 8300000, guid: eb157f96a7455fbea1530f0b6d9c873c, type: 3}
-  peasant: {fileID: 8300000, guid: d66a8403177d5129aef43d7b2a1cf3c6, type: 3}
-  warrior: {fileID: 8300000, guid: 85248720d15b5061982bb11ede93c92f, type: 3}
-  rations: {fileID: 8300000, guid: 8624c5e6f0a4502f885e4b9791b06327, type: 3}
+  _game: {fileID: 1003}
+  _audioSource: {fileID: 1004}
+  _clickClip: {fileID: 8300000, guid: 62470256239e5d4eb5ad614a1ea3734d, type: 3}
+  _harvestClip: {fileID: 8300000, guid: 0fc2c4761df4564d86cb8ee3dd9723bc, type: 3}
+  _raidClip: {fileID: 8300000, guid: eb157f96a7455fbea1530f0b6d9c873c, type: 3}
+  _peasantHireClip: {fileID: 8300000, guid: d66a8403177d5129aef43d7b2a1cf3c6, type: 3}
+  _warriorHireClip: {fileID: 8300000, guid: 85248720d15b5061982bb11ede93c92f, type: 3}
+  _rationsClip: {fileID: 8300000, guid: 8624c5e6f0a4502f885e4b9791b06327, type: 3}
 --- !u!1 &1006
 GameObject:
   m_ObjectHideFlags: 0
@@ -8778,44 +8778,44 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c992def35e6b567aa7565b6563119929, type: 3}
   m_Name:
   m_EditorClassIdentifier:
-  game: {fileID: 1003}
-  audioEffects: {fileID: 1005}
-  gameplayControls: {fileID: 1022}
-  start: {fileID: 1031}
-  pause: {fileID: 1040}
-  pauseLabel: {fileID: 1044}
-  speed: {fileID: 1049}
-  speedLabel: {fileID: 1053}
-  soundLabel: {fileID: 1071}
-  grain: {fileID: 1099}
-  peasants: {fileID: 1123}
-  warriors: {fileID: 1147}
-  day: {fileID: 1159}
-  dayClock: {fileID: 1163}
-  dayProgress: {fileID: 1171}
-  rations: {fileID: 1175}
-  raidCount: {fileID: 1187}
-  raidForecast: {fileID: 1199}
-  raidClock: {fileID: 1203}
-  raidResultBackground: {fileID: 1211}
-  raidResult: {fileID: 1215}
-  hirePeasant: {fileID: 1235}
-  peasantTerms: {fileID: 1244}
-  peasantBlock: {fileID: 1248}
-  hireWarrior: {fileID: 1253}
-  warriorTerms: {fileID: 1262}
-  warriorBlock: {fileID: 1266}
-  hireStatus: {fileID: 1278}
-  hireProgress: {fileID: 1286}
-  finalOverlay: {fileID: 1287}
-  finalTitle: {fileID: 1302}
-  finalSubtitle: {fileID: 1306}
-  finalDay: {fileID: 1326}
-  finalRaids: {fileID: 1337}
-  finalHarvest: {fileID: 1350}
-  finalRations: {fileID: 1361}
-  finalPeasants: {fileID: 1374}
-  finalWarriors: {fileID: 1385}
-  finalLosses: {fileID: 1398}
-  finalSoundLabel: {fileID: 1416}
-  raidHighlight: {r: 0.901961, g: 0.776471, b: 0.717647, a: 1}
+  _game: {fileID: 1003}
+  _settlementAudio: {fileID: 1005}
+  _gameplayControls: {fileID: 1022}
+  _startButton: {fileID: 1031}
+  _pauseButton: {fileID: 1040}
+  _pauseLabel: {fileID: 1044}
+  _speedButton: {fileID: 1049}
+  _speedLabel: {fileID: 1053}
+  _soundLabel: {fileID: 1071}
+  _grainLabel: {fileID: 1099}
+  _peasantCountLabel: {fileID: 1123}
+  _warriorCountLabel: {fileID: 1147}
+  _dayNumberLabel: {fileID: 1159}
+  _dayTimerLabel: {fileID: 1163}
+  _dayProgress: {fileID: 1171}
+  _dailyEconomyLabel: {fileID: 1175}
+  _repelledRaidsLabel: {fileID: 1187}
+  _raidForecastLabel: {fileID: 1199}
+  _raidTimerLabel: {fileID: 1203}
+  _raidResultBackground: {fileID: 1211}
+  _raidResultLabel: {fileID: 1215}
+  _hirePeasantButton: {fileID: 1235}
+  _peasantHireCostLabel: {fileID: 1244}
+  _peasantHireBlockLabel: {fileID: 1248}
+  _hireWarriorButton: {fileID: 1253}
+  _warriorHireCostLabel: {fileID: 1262}
+  _warriorHireBlockLabel: {fileID: 1266}
+  _hireStatusLabel: {fileID: 1278}
+  _hireProgress: {fileID: 1286}
+  _finalOverlay: {fileID: 1287}
+  _finalTitleLabel: {fileID: 1302}
+  _finalSubtitleLabel: {fileID: 1306}
+  _finalDayLabel: {fileID: 1326}
+  _finalRaidsLabel: {fileID: 1337}
+  _finalHarvestLabel: {fileID: 1350}
+  _finalRationsLabel: {fileID: 1361}
+  _finalPeasantsHiredLabel: {fileID: 1374}
+  _finalWarriorsHiredLabel: {fileID: 1385}
+  _finalWarriorsFallenLabel: {fileID: 1398}
+  _finalSoundLabel: {fileID: 1416}
+  _raidHighlightColor: {r: 0.901961, g: 0.776471, b: 0.717647, a: 1}

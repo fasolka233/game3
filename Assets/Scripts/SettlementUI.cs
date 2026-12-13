@@ -5,67 +5,67 @@ using UnityEngine.UI;
 
 public sealed class SettlementUI : MonoBehaviour
 {
-    private static readonly CultureInfo Russian = CultureInfo.GetCultureInfo("ru-RU");
+    private static readonly CultureInfo _russianCulture = CultureInfo.GetCultureInfo("ru-RU");
 
-    [SerializeField] private SettlementGame game;
-    [SerializeField] private SettlementAudio audioEffects;
+    [SerializeField] private SettlementGame _game;
+    [SerializeField] private SettlementAudio _settlementAudio;
 
     [Header("Controls")]
-    [SerializeField] private Button start;
-    [SerializeField] private Button pause;
-    [SerializeField] private Button speed;
-    [SerializeField] private Text pauseLabel;
-    [SerializeField] private Text speedLabel;
-    [SerializeField] private Text soundLabel;
-    [SerializeField] private Text finalSoundLabel;
+    [SerializeField] private Button _startButton;
+    [SerializeField] private Button _pauseButton;
+    [SerializeField] private Button _speedButton;
+    [SerializeField] private Text _pauseLabel;
+    [SerializeField] private Text _speedLabel;
+    [SerializeField] private Text _soundLabel;
+    [SerializeField] private Text _finalSoundLabel;
 
     [Header("Settlement")]
-    [SerializeField] private Text grain;
-    [SerializeField] private Text peasants;
-    [SerializeField] private Text warriors;
-    [SerializeField] private Text day;
-    [SerializeField] private Text dayClock;
-    [SerializeField] private Image dayProgress;
-    [SerializeField] private Text raidCount;
-    [SerializeField] private Text raidForecast;
-    [SerializeField] private Text raidClock;
-    [SerializeField] private Text raidResult;
-    [SerializeField] private Image raidResultBackground;
-    [SerializeField] private Text rations;
-    [SerializeField] private Color raidHighlight;
+    [SerializeField] private Text _grainLabel;
+    [SerializeField] private Text _peasantCountLabel;
+    [SerializeField] private Text _warriorCountLabel;
+    [SerializeField] private Text _dayNumberLabel;
+    [SerializeField] private Text _dayTimerLabel;
+    [SerializeField] private Image _dayProgress;
+    [SerializeField] private Text _repelledRaidsLabel;
+    [SerializeField] private Text _raidForecastLabel;
+    [SerializeField] private Text _raidTimerLabel;
+    [SerializeField] private Text _raidResultLabel;
+    [SerializeField] private Image _raidResultBackground;
+    [SerializeField] private Text _dailyEconomyLabel;
+    [SerializeField] private Color _raidHighlightColor;
 
     [Header("Recruitment")]
-    [SerializeField] private Button hirePeasant;
-    [SerializeField] private Button hireWarrior;
-    [SerializeField] private Text peasantTerms;
-    [SerializeField] private Text warriorTerms;
-    [SerializeField] private Text peasantBlock;
-    [SerializeField] private Text warriorBlock;
-    [SerializeField] private Text hireStatus;
-    [SerializeField] private Image hireProgress;
+    [SerializeField] private Button _hirePeasantButton;
+    [SerializeField] private Button _hireWarriorButton;
+    [SerializeField] private Text _peasantHireCostLabel;
+    [SerializeField] private Text _warriorHireCostLabel;
+    [SerializeField] private Text _peasantHireBlockLabel;
+    [SerializeField] private Text _warriorHireBlockLabel;
+    [SerializeField] private Text _hireStatusLabel;
+    [SerializeField] private Image _hireProgress;
 
     [Header("Results")]
-    [SerializeField] private CanvasGroup gameplayControls;
-    [SerializeField] private GameObject finalOverlay;
-    [SerializeField] private Text finalTitle;
-    [SerializeField] private Text finalSubtitle;
-    [SerializeField] private Text finalDay;
-    [SerializeField] private Text finalRaids;
-    [SerializeField] private Text finalHarvest;
-    [SerializeField] private Text finalRations;
-    [SerializeField] private Text finalPeasants;
-    [SerializeField] private Text finalWarriors;
-    [SerializeField] private Text finalLosses;
+    [SerializeField] private CanvasGroup _gameplayControls;
+    [SerializeField] private GameObject _finalOverlay;
+    [SerializeField] private Text _finalTitleLabel;
+    [SerializeField] private Text _finalSubtitleLabel;
+    [SerializeField] private Text _finalDayLabel;
+    [SerializeField] private Text _finalRaidsLabel;
+    [SerializeField] private Text _finalHarvestLabel;
+    [SerializeField] private Text _finalRationsLabel;
+    [SerializeField] private Text _finalPeasantsHiredLabel;
+    [SerializeField] private Text _finalWarriorsHiredLabel;
+    [SerializeField] private Text _finalWarriorsFallenLabel;
 
-    private Color raidResultColor;
-    private float flashUntil;
-    private int displayedRaids;
+    private Color _raidResultDefaultColor;
+    private float _raidHighlightEndsAt;
+    private int _displayedRaids;
 
-    private void Awake() => raidResultColor = raidResultBackground.color;
+    private void Awake() => _raidResultDefaultColor = _raidResultBackground.color;
 
-    private void OnEnable() => game.Changed += Render;
+    private void OnEnable() => _game.Changed += Render;
 
-    private void OnDisable() => game.Changed -= Render;
+    private void OnDisable() => _game.Changed -= Render;
 
     private void Start()
     {
@@ -75,130 +75,130 @@ public sealed class SettlementUI : MonoBehaviour
 
     private void LateUpdate()
     {
-        dayProgress.fillAmount = game.DayProgress;
-        dayClock.text = Clock(game.DayRemaining);
-        string countdown = game.PeacefulChecksRemaining > 0 ? "До проверки" : "До набега";
-        raidClock.text = game.IsFinished ? "Партия окончена" : countdown + "  ·  " + Clock(game.RaidCheckRemaining);
-        hireProgress.fillAmount = game.HireProgress;
-        raidResultBackground.color = Color.Lerp(
-            raidResultColor, raidHighlight, Mathf.Clamp01((flashUntil - Time.unscaledTime) / 0.6f));
+        _dayProgress.fillAmount = _game.DayProgress;
+        _dayTimerLabel.text = Clock(_game.DayRemaining);
+        string countdown = _game.PeacefulChecksRemaining > 0 ? "До проверки" : "До набега";
+        _raidTimerLabel.text = _game.IsFinished ? "Партия окончена" : countdown + "  ·  " + Clock(_game.RaidCheckRemaining);
+        _hireProgress.fillAmount = _game.HireProgress;
+        _raidResultBackground.color = Color.Lerp(
+            _raidResultDefaultColor, _raidHighlightColor, Mathf.Clamp01((_raidHighlightEndsAt - Time.unscaledTime) / 0.6f));
     }
 
     public void StartGame()
     {
-        if (game.StartGame())
-            audioEffects.Click();
+        if (_game.StartGame())
+            _settlementAudio.Click();
     }
 
     public void TogglePause()
     {
-        if (game.TogglePause())
-            audioEffects.Click();
+        if (_game.TogglePause())
+            _settlementAudio.Click();
     }
 
     public void ToggleSpeed()
     {
-        if (game.ToggleSpeed())
-            audioEffects.Click();
+        if (_game.ToggleSpeed())
+            _settlementAudio.Click();
     }
 
     public void Restart()
     {
-        audioEffects.Clear();
-        game.Restart();
-        audioEffects.Click();
+        _settlementAudio.Clear();
+        _game.Restart();
+        _settlementAudio.Click();
     }
 
     public void ToggleSound()
     {
-        audioEffects.Toggle();
+        _settlementAudio.Toggle();
         RenderSound();
     }
 
     public void HirePeasant()
     {
-        if (game.TryHire(Recruit.Peasant))
-            audioEffects.Click();
+        if (_game.TryHire(Recruit.Peasant))
+            _settlementAudio.Click();
     }
 
     public void HireWarrior()
     {
-        if (game.TryHire(Recruit.Warrior))
-            audioEffects.Click();
+        if (_game.TryHire(Recruit.Warrior))
+            _settlementAudio.Click();
     }
 
     private void Render()
     {
-        start.interactable = game.State == SessionState.Ready;
-        pause.interactable = game.State == SessionState.Running || game.State == SessionState.Paused;
-        speed.interactable = pause.interactable;
-        pauseLabel.text = game.State == SessionState.Paused ? "Продолжить" : "Пауза";
-        speedLabel.text = "×" + game.Speed;
-        grain.text = Number(game.Grain);
-        peasants.text = Number(game.Peasants);
-        warriors.text = Number(game.Warriors);
-        day.text = "Сутки " + game.Day;
-        raidCount.text = game.RaidsRepelled + " из " + game.RaidsToWin;
-        rations.text = game.RationsShort
+        _startButton.interactable = _game.State == SessionState.Ready;
+        _pauseButton.interactable = _game.State == SessionState.Running || _game.State == SessionState.Paused;
+        _speedButton.interactable = _pauseButton.interactable;
+        _pauseLabel.text = _game.State == SessionState.Paused ? "Продолжить" : "Пауза";
+        _speedLabel.text = "×" + _game.Speed;
+        _grainLabel.text = Number(_game.Grain);
+        _peasantCountLabel.text = Number(_game.Peasants);
+        _warriorCountLabel.text = Number(_game.Warriors);
+        _dayNumberLabel.text = "Сутки " + _game.Day;
+        _repelledRaidsLabel.text = _game.RaidsRepelled + " из " + _game.RaidsToWin;
+        _dailyEconomyLabel.text = _game.RationsShort
             ? "Зерна на питание не хватило"
-            : game.Day == 1 && !game.IsFinished
+            : _game.Day == 1 && !_game.IsFinished
                 ? "Урожай и питание учитываются в конце суток"
-                : "Урожай  +" + Number(game.LastHarvest) + "     ·     Питание  −" + Number(game.LastRations);
+                : "Урожай  +" + Number(_game.LastHarvest) + "     ·     Питание  −" + Number(_game.LastRations);
 
         RenderRaid();
         RenderHire();
-        gameplayControls.interactable = !game.IsFinished;
-        finalOverlay.SetActive(game.IsFinished);
-        if (game.IsFinished)
+        _gameplayControls.interactable = !_game.IsFinished;
+        _finalOverlay.SetActive(_game.IsFinished);
+        if (_game.IsFinished)
             RenderFinal();
     }
 
     private void RenderRaid()
     {
-        if (game.PeacefulChecksRemaining > 0)
+        if (_game.PeacefulChecksRemaining > 0)
         {
-            raidForecast.text = "Первый набег через " + game.PeacefulChecksRemaining + " " +
-                Plural(game.PeacefulChecksRemaining, "цикл", "цикла", "циклов");
+            _raidForecastLabel.text = "Первый набег через " + _game.PeacefulChecksRemaining + " " +
+                Plural(_game.PeacefulChecksRemaining, "цикл", "цикла", "циклов");
         }
         else
         {
-            string ordinal = game.RaidsFought == 0 ? "Первый" : "Следующий";
-            raidForecast.text = game.IsFinished
-                ? "Последний набег  ·  " + Enemies(game.LastRaidEnemies)
-                : ordinal + " набег  ·  " + Enemies(game.NextRaidEnemies);
+            string ordinal = _game.RaidsFought == 0 ? "Первый" : "Следующий";
+            _raidForecastLabel.text = _game.IsFinished
+                ? "Последний набег  ·  " + Enemies(_game.LastRaidEnemies)
+                : ordinal + " набег  ·  " + Enemies(_game.NextRaidEnemies);
         }
 
-        raidResult.text = game.RaidsFought == 0
+        _raidResultLabel.text = _game.RaidsFought == 0
             ? "Поселение готовится к первому набегу"
-            : (game.State == SessionState.Lost ? "Оборона прорвана" : "Набег отбит") +
-                "  ·  " + Enemies(game.LastRaidEnemies) + "  ·  потери " + Number(game.LastRaidLosses);
+            : (_game.State == SessionState.Lost ? "Оборона прорвана" : "Набег отбит") +
+                "  ·  " + Enemies(_game.LastRaidEnemies) + "  ·  потери " + Number(_game.LastRaidLosses);
 
-        if (displayedRaids != game.RaidsFought)
+        if (_displayedRaids != _game.RaidsFought)
         {
-            displayedRaids = game.RaidsFought;
-            flashUntil = displayedRaids > 0 ? Time.unscaledTime + 0.6f : 0;
+            _displayedRaids = _game.RaidsFought;
+            _raidHighlightEndsAt = _displayedRaids > 0 ? Time.unscaledTime + 0.6f : 0;
         }
     }
 
     private void RenderHire()
     {
-        RenderHireButton(Recruit.Peasant, hirePeasant, peasantTerms, peasantBlock);
-        RenderHireButton(Recruit.Warrior, hireWarrior, warriorTerms, warriorBlock);
+        RenderHireButton(Recruit.Peasant, _hirePeasantButton, _peasantHireCostLabel, _peasantHireBlockLabel);
+        RenderHireButton(Recruit.Warrior, _hireWarriorButton, _warriorHireCostLabel, _warriorHireBlockLabel);
 
-        switch (game.PendingRecruit)
+        switch (_game.PendingRecruit)
         {
-            case Recruit.Peasant: hireStatus.text = "Крестьянин в пути"; break;
-            case Recruit.Warrior: hireStatus.text = "Воин в пути"; break;
-            default: hireStatus.text = "Место для найма свободно"; break;
+            case Recruit.Peasant: _hireStatusLabel.text = "Крестьянин в пути"; break;
+            case Recruit.Warrior: _hireStatusLabel.text = "Воин в пути"; break;
+            default: _hireStatusLabel.text = "Место для найма свободно"; break;
         }
     }
 
     private void RenderHireButton(Recruit recruit, Button button, Text terms, Text block)
     {
-        HireBlock reason = game.GetHireBlock(recruit);
+        HireBlock reason = _game.GetHireBlock(recruit);
         button.interactable = reason == HireBlock.None;
-        terms.text = game.HireCost(recruit) + " зерна  ·  " +
-            game.HireDuration(recruit).ToString("0.##", Russian) + " с";
+        terms.text = _game.HireCost(recruit) + " зерна  ·  " +
+            _game.HireDuration(recruit).ToString("0.##", _russianCulture) + " с";
 
         switch (reason)
         {
@@ -213,25 +213,25 @@ public sealed class SettlementUI : MonoBehaviour
 
     private void RenderSound()
     {
-        soundLabel.text = audioEffects.Muted ? "Звук выкл" : "Звук вкл";
-        finalSoundLabel.text = soundLabel.text;
+        _soundLabel.text = _settlementAudio.Muted ? "Звук выкл" : "Звук вкл";
+        _finalSoundLabel.text = _soundLabel.text;
     }
 
     private void RenderFinal()
     {
-        bool won = game.State == SessionState.Won;
-        finalTitle.text = won ? "Поселение устояло" : "Поселение пало";
-        finalSubtitle.text = won ? "Удержана последняя волна" : "Последняя волна прорвала оборону";
-        finalDay.text = Number(game.Day);
-        finalRaids.text = game.RaidsRepelled + " из " + game.RaidsToWin;
-        finalHarvest.text = Number(game.GrainProduced);
-        finalRations.text = Number(game.GrainConsumed);
-        finalPeasants.text = Number(game.PeasantsHired);
-        finalWarriors.text = Number(game.WarriorsHired);
-        finalLosses.text = Number(game.WarriorsFallen);
+        bool won = _game.State == SessionState.Won;
+        _finalTitleLabel.text = won ? "Поселение устояло" : "Поселение пало";
+        _finalSubtitleLabel.text = won ? "Удержана последняя волна" : "Последняя волна прорвала оборону";
+        _finalDayLabel.text = Number(_game.Day);
+        _finalRaidsLabel.text = _game.RaidsRepelled + " из " + _game.RaidsToWin;
+        _finalHarvestLabel.text = Number(_game.GrainProduced);
+        _finalRationsLabel.text = Number(_game.GrainConsumed);
+        _finalPeasantsHiredLabel.text = Number(_game.PeasantsHired);
+        _finalWarriorsHiredLabel.text = Number(_game.WarriorsHired);
+        _finalWarriorsFallenLabel.text = Number(_game.WarriorsFallen);
     }
 
-    private static string Number(long value) => value.ToString("N0", Russian);
+    private static string Number(long value) => value.ToString("N0", _russianCulture);
 
     private static string Enemies(long count) => Number(count) + " " + Plural(count, "враг", "врага", "врагов");
 

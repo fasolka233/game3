@@ -4,26 +4,26 @@ using UnityEngine;
 [RequireComponent(typeof(AudioSource))]
 public sealed class SettlementAudio : MonoBehaviour
 {
-    [SerializeField] private SettlementGame game;
-    [SerializeField] private AudioSource source;
-    [SerializeField] private AudioClip click;
-    [SerializeField] private AudioClip harvest;
-    [SerializeField] private AudioClip raid;
-    [SerializeField] private AudioClip peasant;
-    [SerializeField] private AudioClip warrior;
-    [SerializeField] private AudioClip rations;
+    [SerializeField] private SettlementGame _game;
+    [SerializeField] private AudioSource _audioSource;
+    [SerializeField] private AudioClip _clickClip;
+    [SerializeField] private AudioClip _harvestClip;
+    [SerializeField] private AudioClip _raidClip;
+    [SerializeField] private AudioClip _peasantHireClip;
+    [SerializeField] private AudioClip _warriorHireClip;
+    [SerializeField] private AudioClip _rationsClip;
 
     private const double EffectGap = 0.035;
-    private readonly Queue<AudioClip> pending = new Queue<AudioClip>();
-    private double nextEffectAt;
+    private readonly Queue<AudioClip> _queuedClips = new Queue<AudioClip>();
+    private double _nextEffectAt;
 
     public bool Muted { get; private set; }
 
-    private void OnEnable() => game.SoundPlayed += Enqueue;
+    private void OnEnable() => _game.SoundPlayed += Enqueue;
 
     private void OnDisable()
     {
-        game.SoundPlayed -= Enqueue;
+        _game.SoundPlayed -= Enqueue;
         Clear();
     }
 
@@ -38,15 +38,15 @@ public sealed class SettlementAudio : MonoBehaviour
 
     public void Clear()
     {
-        pending.Clear();
-        source.Stop();
-        nextEffectAt = 0;
+        _queuedClips.Clear();
+        _audioSource.Stop();
+        _nextEffectAt = 0;
     }
 
     public void Click()
     {
         if (!Muted)
-            source.PlayOneShot(click, 0.64f);
+            _audioSource.PlayOneShot(_clickClip, 0.64f);
     }
 
     private void Enqueue(SettlementSound sound)
@@ -56,21 +56,21 @@ public sealed class SettlementAudio : MonoBehaviour
 
         switch (sound)
         {
-            case SettlementSound.Harvest: pending.Enqueue(harvest); break;
-            case SettlementSound.Raid: pending.Enqueue(raid); break;
-            case SettlementSound.Peasant: pending.Enqueue(peasant); break;
-            case SettlementSound.Warrior: pending.Enqueue(warrior); break;
-            case SettlementSound.Rations: pending.Enqueue(rations); break;
+            case SettlementSound.Harvest: _queuedClips.Enqueue(_harvestClip); break;
+            case SettlementSound.Raid: _queuedClips.Enqueue(_raidClip); break;
+            case SettlementSound.Peasant: _queuedClips.Enqueue(_peasantHireClip); break;
+            case SettlementSound.Warrior: _queuedClips.Enqueue(_warriorHireClip); break;
+            case SettlementSound.Rations: _queuedClips.Enqueue(_rationsClip); break;
         }
     }
 
     private void Update()
     {
-        if (pending.Count == 0 || AudioSettings.dspTime < nextEffectAt)
+        if (_queuedClips.Count == 0 || AudioSettings.dspTime < _nextEffectAt)
             return;
 
-        AudioClip clip = pending.Dequeue();
-        source.PlayOneShot(clip);
-        nextEffectAt = AudioSettings.dspTime + clip.length + EffectGap;
+        AudioClip clip = _queuedClips.Dequeue();
+        _audioSource.PlayOneShot(clip);
+        _nextEffectAt = AudioSettings.dspTime + clip.length + EffectGap;
     }
 }

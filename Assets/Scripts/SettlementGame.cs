@@ -9,33 +9,33 @@ public enum SettlementSound { Harvest, Raid, Peasant, Warrior, Rations }
 public sealed class SettlementGame : MonoBehaviour
 {
     [Header("Starting resources")]
-    [SerializeField, Min(0)] private int startingGrain = 24;
-    [SerializeField, Min(0)] private int startingPeasants = 4;
-    [SerializeField, Min(0)] private int startingWarriors = 3;
+    [SerializeField, Min(0)] private int _startingGrain = 24;
+    [SerializeField, Min(0)] private int _startingPeasants = 4;
+    [SerializeField, Min(0)] private int _startingWarriors = 3;
 
     [Header("Daily economy")]
-    [SerializeField, Min(0.1f)] private float daySeconds = 30f;
-    [SerializeField, Min(0)] private int grainPerPeasant = 7;
-    [SerializeField, Min(0)] private int grainPerResident = 1;
+    [SerializeField, Min(0.1f)] private float _dayDurationSeconds = 30f;
+    [SerializeField, Min(0)] private int _grainPerPeasant = 7;
+    [SerializeField, Min(0)] private int _grainPerResident = 1;
 
     [Header("Recruitment")]
-    [SerializeField, Min(0)] private int peasantCost = 6;
-    [SerializeField, Min(0.1f)] private float peasantSeconds = 3f;
-    [SerializeField, Min(0)] private int warriorCost = 6;
-    [SerializeField, Min(0.1f)] private float warriorSeconds = 2.5f;
+    [SerializeField, Min(0)] private int _peasantCost = 6;
+    [SerializeField, Min(0.1f)] private float _peasantHireSeconds = 3f;
+    [SerializeField, Min(0)] private int _warriorCost = 6;
+    [SerializeField, Min(0.1f)] private float _warriorHireSeconds = 2.5f;
 
     [Header("Raids")]
-    [SerializeField, Min(0)] private int peacefulCycles = 3;
-    [SerializeField, Min(1)] private int raidIntervalDays = 1;
-    [SerializeField, Min(1)] private int firstRaidEnemies = 1;
-    [SerializeField, Min(0)] private int enemyGrowth = 1;
-    [SerializeField, Min(1)] private int raidsToWin = 10;
+    [SerializeField, Min(0)] private int _peacefulCycles = 3;
+    [SerializeField, Min(1)] private int _raidIntervalDays = 1;
+    [SerializeField, Min(1)] private int _firstRaidEnemies = 1;
+    [SerializeField, Min(0)] private int _extraEnemiesPerRaid = 1;
+    [SerializeField, Min(1)] private int _raidsToWin = 10;
 
-    private double elapsed;
-    private double nextDayAt;
-    private double recruitmentEndsAt;
-    private long checks;
-    private int raidsFought;
+    private double _elapsedSeconds;
+    private double _dayEndsAt;
+    private double _recruitmentEndsAt;
+    private long _raidChecks;
+    private int _raidsFought;
 
     public event Action Changed;
     public event Action<SettlementSound> SoundPlayed;
@@ -59,27 +59,27 @@ public sealed class SettlementGame : MonoBehaviour
     public long LastRaidEnemies { get; private set; }
     public long LastRaidLosses { get; private set; }
 
-    public int RaidsToWin => raidsToWin;
+    public int RaidsToWin => _raidsToWin;
     public bool IsFinished => State == SessionState.Won || State == SessionState.Lost;
-    public int RaidsFought => raidsFought;
-    public long PeacefulChecksRemaining => Math.Max(0, peacefulCycles - checks);
-    public long NextRaidEnemies => firstRaidEnemies + (long)raidsFought * enemyGrowth;
-    public double DayRemaining => Math.Max(0, nextDayAt - elapsed);
-    public double RaidCheckRemaining => DayRemaining + (raidIntervalDays - 1L - (Day - 1) % raidIntervalDays) * (double)daySeconds;
-    public float DayProgress => (float)(1 - DayRemaining / daySeconds);
+    public int RaidsFought => _raidsFought;
+    public long PeacefulChecksRemaining => Math.Max(0, _peacefulCycles - _raidChecks);
+    public long NextRaidEnemies => _firstRaidEnemies + (long)_raidsFought * _extraEnemiesPerRaid;
+    public double DayRemaining => Math.Max(0, _dayEndsAt - _elapsedSeconds);
+    public double RaidCheckRemaining => DayRemaining + (_raidIntervalDays - 1L - (Day - 1) % _raidIntervalDays) * (double)_dayDurationSeconds;
+    public float DayProgress => (float)(1 - DayRemaining / _dayDurationSeconds);
     public float HireProgress => PendingRecruit == Recruit.None
         ? 0f
-        : (float)(1 - (recruitmentEndsAt - elapsed) / HireDuration(PendingRecruit));
+        : (float)(1 - (_recruitmentEndsAt - _elapsedSeconds) / HireDuration(PendingRecruit));
 
     private void OnValidate()
     {
-        daySeconds = Mathf.Max(0.1f, daySeconds);
-        peasantSeconds = Mathf.Max(0.1f, peasantSeconds);
-        warriorSeconds = Mathf.Max(0.1f, warriorSeconds);
-        peacefulCycles = Mathf.Max(0, peacefulCycles);
-        raidIntervalDays = Mathf.Max(1, raidIntervalDays);
-        firstRaidEnemies = Mathf.Max(1, firstRaidEnemies);
-        raidsToWin = Mathf.Max(1, raidsToWin);
+        _dayDurationSeconds = Mathf.Max(0.1f, _dayDurationSeconds);
+        _peasantHireSeconds = Mathf.Max(0.1f, _peasantHireSeconds);
+        _warriorHireSeconds = Mathf.Max(0.1f, _warriorHireSeconds);
+        _peacefulCycles = Mathf.Max(0, _peacefulCycles);
+        _raidIntervalDays = Mathf.Max(1, _raidIntervalDays);
+        _firstRaidEnemies = Mathf.Max(1, _firstRaidEnemies);
+        _raidsToWin = Mathf.Max(1, _raidsToWin);
     }
 
     private void Awake()
@@ -96,9 +96,9 @@ public sealed class SettlementGame : MonoBehaviour
         PendingRecruit = Recruit.None;
         Speed = 1;
         Day = 1;
-        Grain = startingGrain;
-        Peasants = startingPeasants;
-        Warriors = startingWarriors;
+        Grain = _startingGrain;
+        Peasants = _startingPeasants;
+        Warriors = _startingWarriors;
         RaidsRepelled = 0;
         GrainProduced = 0;
         GrainConsumed = 0;
@@ -110,11 +110,11 @@ public sealed class SettlementGame : MonoBehaviour
         RationsShort = false;
         LastRaidEnemies = 0;
         LastRaidLosses = 0;
-        elapsed = 0;
-        nextDayAt = daySeconds;
-        recruitmentEndsAt = double.PositiveInfinity;
-        checks = 0;
-        raidsFought = 0;
+        _elapsedSeconds = 0;
+        _dayEndsAt = _dayDurationSeconds;
+        _recruitmentEndsAt = double.PositiveInfinity;
+        _raidChecks = 0;
+        _raidsFought = 0;
         Changed?.Invoke();
     }
 
@@ -156,9 +156,9 @@ public sealed class SettlementGame : MonoBehaviour
         return true;
     }
 
-    public int HireCost(Recruit recruit) => recruit == Recruit.Peasant ? peasantCost : warriorCost;
+    public int HireCost(Recruit recruit) => recruit == Recruit.Peasant ? _peasantCost : _warriorCost;
 
-    public float HireDuration(Recruit recruit) => recruit == Recruit.Peasant ? peasantSeconds : warriorSeconds;
+    public float HireDuration(Recruit recruit) => recruit == Recruit.Peasant ? _peasantHireSeconds : _warriorHireSeconds;
 
     public HireBlock GetHireBlock(Recruit recruit)
     {
@@ -181,7 +181,7 @@ public sealed class SettlementGame : MonoBehaviour
 
         Grain -= HireCost(recruit);
         PendingRecruit = recruit;
-        recruitmentEndsAt = elapsed + HireDuration(recruit);
+        _recruitmentEndsAt = _elapsedSeconds + HireDuration(recruit);
         Changed?.Invoke();
         return true;
     }
@@ -191,19 +191,19 @@ public sealed class SettlementGame : MonoBehaviour
         if (State != SessionState.Running || realSeconds <= 0 || double.IsNaN(realSeconds))
             return;
 
-        double frameEnd = elapsed + realSeconds * Speed;
+        double frameEnd = _elapsedSeconds + realSeconds * Speed;
         while (State == SessionState.Running)
         {
             // Recruitment takes precedence when both deadlines coincide.
-            double nextEvent = Math.Min(recruitmentEndsAt, nextDayAt);
+            double nextEvent = Math.Min(_recruitmentEndsAt, _dayEndsAt);
             if (nextEvent > frameEnd)
             {
-                elapsed = frameEnd;
+                _elapsedSeconds = frameEnd;
                 break;
             }
 
-            elapsed = nextEvent;
-            if (recruitmentEndsAt <= nextDayAt)
+            _elapsedSeconds = nextEvent;
+            if (_recruitmentEndsAt <= _dayEndsAt)
                 CompleteHire();
             else
                 CloseDay();
@@ -215,7 +215,7 @@ public sealed class SettlementGame : MonoBehaviour
     private void CompleteHire()
     {
         Recruit finished = PendingRecruit;
-        recruitmentEndsAt = double.PositiveInfinity;
+        _recruitmentEndsAt = double.PositiveInfinity;
         PendingRecruit = Recruit.None;
 
         if (finished == Recruit.Peasant)
@@ -233,13 +233,13 @@ public sealed class SettlementGame : MonoBehaviour
 
     private void CloseDay()
     {
-        LastHarvest = Peasants * grainPerPeasant;
+        LastHarvest = Peasants * _grainPerPeasant;
         Grain += LastHarvest;
         GrainProduced += LastHarvest;
         if (LastHarvest > 0)
             SoundPlayed?.Invoke(SettlementSound.Harvest);
 
-        long needed = (Peasants + Warriors) * grainPerResident;
+        long needed = (Peasants + Warriors) * _grainPerResident;
         LastRations = Math.Min(needed, Grain);
         RationsShort = LastRations < needed;
         Grain -= LastRations;
@@ -247,10 +247,10 @@ public sealed class SettlementGame : MonoBehaviour
         if (LastRations > 0)
             SoundPlayed?.Invoke(SettlementSound.Rations);
 
-        if (Day % raidIntervalDays == 0)
+        if (Day % _raidIntervalDays == 0)
         {
-            checks++;
-            if (checks > peacefulCycles)
+            _raidChecks++;
+            if (_raidChecks > _peacefulCycles)
                 FightRaid();
         }
 
@@ -258,13 +258,13 @@ public sealed class SettlementGame : MonoBehaviour
             return;
 
         Day++;
-        nextDayAt += daySeconds;
+        _dayEndsAt += _dayDurationSeconds;
     }
 
     private void FightRaid()
     {
         LastRaidEnemies = NextRaidEnemies;
-        raidsFought++;
+        _raidsFought++;
         LastRaidLosses = Math.Min(Warriors, LastRaidEnemies);
         Warriors -= LastRaidLosses;
         WarriorsFallen += LastRaidLosses;
@@ -278,7 +278,7 @@ public sealed class SettlementGame : MonoBehaviour
         }
 
         RaidsRepelled++;
-        if (RaidsRepelled >= raidsToWin)
+        if (RaidsRepelled >= _raidsToWin)
             State = SessionState.Won;
     }
 }
