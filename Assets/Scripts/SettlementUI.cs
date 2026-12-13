@@ -1,5 +1,6 @@
 using System;
 using System.Globalization;
+using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -14,48 +15,48 @@ public sealed class SettlementUI : MonoBehaviour
     [SerializeField] private Button _startButton;
     [SerializeField] private Button _pauseButton;
     [SerializeField] private Button _speedButton;
-    [SerializeField] private Text _pauseLabel;
-    [SerializeField] private Text _speedLabel;
-    [SerializeField] private Text _soundLabel;
-    [SerializeField] private Text _finalSoundLabel;
+    [SerializeField] private TextMeshProUGUI _pauseLabel;
+    [SerializeField] private TextMeshProUGUI _speedLabel;
+    [SerializeField] private TextMeshProUGUI _soundLabel;
+    [SerializeField] private TextMeshProUGUI _finalSoundLabel;
 
     [Header("Settlement")]
-    [SerializeField] private Text _grainLabel;
-    [SerializeField] private Text _peasantCountLabel;
-    [SerializeField] private Text _warriorCountLabel;
-    [SerializeField] private Text _dayNumberLabel;
-    [SerializeField] private Text _dayTimerLabel;
+    [SerializeField] private TextMeshProUGUI _grainLabel;
+    [SerializeField] private TextMeshProUGUI _peasantCountLabel;
+    [SerializeField] private TextMeshProUGUI _warriorCountLabel;
+    [SerializeField] private TextMeshProUGUI _dayNumberLabel;
+    [SerializeField] private TextMeshProUGUI _dayTimerLabel;
     [SerializeField] private Image _dayProgress;
-    [SerializeField] private Text _repelledRaidsLabel;
-    [SerializeField] private Text _raidForecastLabel;
-    [SerializeField] private Text _raidTimerLabel;
-    [SerializeField] private Text _raidResultLabel;
+    [SerializeField] private TextMeshProUGUI _repelledRaidsLabel;
+    [SerializeField] private TextMeshProUGUI _raidForecastLabel;
+    [SerializeField] private TextMeshProUGUI _raidTimerLabel;
+    [SerializeField] private TextMeshProUGUI _raidResultLabel;
     [SerializeField] private Image _raidResultBackground;
-    [SerializeField] private Text _dailyEconomyLabel;
+    [SerializeField] private TextMeshProUGUI _dailyEconomyLabel;
     [SerializeField] private Color _raidHighlightColor;
 
     [Header("Recruitment")]
     [SerializeField] private Button _hirePeasantButton;
     [SerializeField] private Button _hireWarriorButton;
-    [SerializeField] private Text _peasantHireCostLabel;
-    [SerializeField] private Text _warriorHireCostLabel;
-    [SerializeField] private Text _peasantHireBlockLabel;
-    [SerializeField] private Text _warriorHireBlockLabel;
-    [SerializeField] private Text _hireStatusLabel;
+    [SerializeField] private TextMeshProUGUI _peasantHireCostLabel;
+    [SerializeField] private TextMeshProUGUI _warriorHireCostLabel;
+    [SerializeField] private TextMeshProUGUI _peasantHireBlockLabel;
+    [SerializeField] private TextMeshProUGUI _warriorHireBlockLabel;
+    [SerializeField] private TextMeshProUGUI _hireStatusLabel;
     [SerializeField] private Image _hireProgress;
 
     [Header("Results")]
     [SerializeField] private CanvasGroup _gameplayControls;
     [SerializeField] private GameObject _finalOverlay;
-    [SerializeField] private Text _finalTitleLabel;
-    [SerializeField] private Text _finalSubtitleLabel;
-    [SerializeField] private Text _finalDayLabel;
-    [SerializeField] private Text _finalRaidsLabel;
-    [SerializeField] private Text _finalHarvestLabel;
-    [SerializeField] private Text _finalRationsLabel;
-    [SerializeField] private Text _finalPeasantsHiredLabel;
-    [SerializeField] private Text _finalWarriorsHiredLabel;
-    [SerializeField] private Text _finalWarriorsFallenLabel;
+    [SerializeField] private TextMeshProUGUI _finalTitleLabel;
+    [SerializeField] private TextMeshProUGUI _finalSubtitleLabel;
+    [SerializeField] private TextMeshProUGUI _finalDayLabel;
+    [SerializeField] private TextMeshProUGUI _finalRaidsLabel;
+    [SerializeField] private TextMeshProUGUI _finalHarvestLabel;
+    [SerializeField] private TextMeshProUGUI _finalRationsLabel;
+    [SerializeField] private TextMeshProUGUI _finalPeasantsHiredLabel;
+    [SerializeField] private TextMeshProUGUI _finalWarriorsHiredLabel;
+    [SerializeField] private TextMeshProUGUI _finalWarriorsFallenLabel;
 
     private Color _raidResultDefaultColor;
     private float _raidHighlightEndsAt;
@@ -193,7 +194,7 @@ public sealed class SettlementUI : MonoBehaviour
         }
     }
 
-    private void RenderHireButton(Recruit recruit, Button button, Text terms, Text block)
+    private void RenderHireButton(Recruit recruit, Button button, TextMeshProUGUI terms, TextMeshProUGUI block)
     {
         HireBlock reason = _game.GetHireBlock(recruit);
         button.interactable = reason == HireBlock.None;

@@ -478,7 +478,7 @@ MonoBehaviour:
   m_ReferencePixelsPerUnit: 100
   m_ScaleFactor: 1
   m_ReferenceResolution: {x: 1920, y: 1080}
-  m_ScreenMatchMode: 0
+  m_ScreenMatchMode: 1
   m_MatchWidthOrHeight: 0
   m_PhysicalUnit: 3
   m_FallbackScreenDPI: 96
@@ -694,7 +694,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1023}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5f7201a12d95ffc409449d95f23cf332, type: 3}
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
   m_Name:
   m_EditorClassIdentifier:
   m_Material: {fileID: 0}
@@ -705,20 +705,32 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_FontData:
-    m_Font: {fileID: 12800000, guid: 9445790dc13a56b185be05af7149d1ad, type: 3}
-    m_FontSize: 57
-    m_FontStyle: 0
-    m_BestFit: 0
-    m_MinSize: 10
-    m_MaxSize: 57
-    m_Alignment: 3
-    m_AlignByGeometry: 0
-    m_RichText: 0
-    m_HorizontalOverflow: 0
-    m_VerticalOverflow: 1
-    m_LineSpacing: 1
-  m_Text: "До десятого набега"
+  m_text: "До десятого набега"
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 2a0762f302335b8db079b20f46c8bd18, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 2a0762f302335b8db079b20f46c8bd18, type: 2}
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4280297509
+  m_fontColor: {r: 0.145098, g: 0.156863, b: 0.12549, a: 1}
+  m_fontSize: 57
+  m_fontSizeBase: 57
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 10
+  m_fontSizeMax: 57
+  m_fontStyle: 0
+  m_HorizontalAlignment: 1
+  m_VerticalAlignment: 512
+  m_textAlignment: 65535
+  m_enableWordWrapping: 1
+  m_enableKerning: 1
+  m_isRichText: 0
+  m_isOrthographic: 1
+  m_overflowMode: 0
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_pageToDisplay: 1
+  m_hasFontAssetChanged: 0
 --- !u!1 &1027
 GameObject:
   m_ObjectHideFlags: 0
@@ -908,7 +920,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1032}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5f7201a12d95ffc409449d95f23cf332, type: 3}
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
   m_Name:
   m_EditorClassIdentifier:
   m_Material: {fileID: 0}
@@ -919,20 +931,32 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_FontData:
-    m_Font: {fileID: 12800000, guid: 9445790dc13a56b185be05af7149d1ad, type: 3}
-    m_FontSize: 24
-    m_FontStyle: 0
-    m_BestFit: 0
-    m_MinSize: 10
-    m_MaxSize: 24
-    m_Alignment: 4
-    m_AlignByGeometry: 0
-    m_RichText: 0
-    m_HorizontalOverflow: 0
-    m_VerticalOverflow: 1
-    m_LineSpacing: 1
-  m_Text: "Старт"
+  m_text: "Старт"
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 2a0762f302335b8db079b20f46c8bd18, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 2a0762f302335b8db079b20f46c8bd18, type: 2}
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4294245631
+  m_fontColor: {r: 1, g: 0.988235, b: 0.956863, a: 1}
+  m_fontSize: 24
+  m_fontSizeBase: 24
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 10
+  m_fontSizeMax: 24
+  m_fontStyle: 0
+  m_HorizontalAlignment: 2
+  m_VerticalAlignment: 512
+  m_textAlignment: 65535
+  m_enableWordWrapping: 1
+  m_enableKerning: 1
+  m_isRichText: 0
+  m_isOrthographic: 1
+  m_overflowMode: 0
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_pageToDisplay: 1
+  m_hasFontAssetChanged: 0
 --- !u!1 &1036
 GameObject:
   m_ObjectHideFlags: 0
@@ -1122,7 +1146,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1041}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5f7201a12d95ffc409449d95f23cf332, type: 3}
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
   m_Name:
   m_EditorClassIdentifier:
   m_Material: {fileID: 0}
@@ -1133,20 +1157,32 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_FontData:
-    m_Font: {fileID: 12800000, guid: 9445790dc13a56b185be05af7149d1ad, type: 3}
-    m_FontSize: 24
-    m_FontStyle: 0
-    m_BestFit: 0
-    m_MinSize: 10
-    m_MaxSize: 24
-    m_Alignment: 4
-    m_AlignByGeometry: 0
-    m_RichText: 0
-    m_HorizontalOverflow: 0
-    m_VerticalOverflow: 1
-    m_LineSpacing: 1
-  m_Text: "Пауза"
+  m_text: "Пауза"
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 2a0762f302335b8db079b20f46c8bd18, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 2a0762f302335b8db079b20f46c8bd18, type: 2}
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4280297509
+  m_fontColor: {r: 0.145098, g: 0.156863, b: 0.12549, a: 1}
+  m_fontSize: 24
+  m_fontSizeBase: 24
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 10
+  m_fontSizeMax: 24
+  m_fontStyle: 0
+  m_HorizontalAlignment: 2
+  m_VerticalAlignment: 512
+  m_textAlignment: 65535
+  m_enableWordWrapping: 1
+  m_enableKerning: 1
+  m_isRichText: 0
+  m_isOrthographic: 1
+  m_overflowMode: 0
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_pageToDisplay: 1
+  m_hasFontAssetChanged: 0
 --- !u!1 &1045
 GameObject:
   m_ObjectHideFlags: 0
@@ -1336,7 +1372,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1050}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5f7201a12d95ffc409449d95f23cf332, type: 3}
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
   m_Name:
   m_EditorClassIdentifier:
   m_Material: {fileID: 0}
@@ -1347,20 +1383,32 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_FontData:
-    m_Font: {fileID: 12800000, guid: 9445790dc13a56b185be05af7149d1ad, type: 3}
-    m_FontSize: 24
-    m_FontStyle: 0
-    m_BestFit: 0
-    m_MinSize: 10
-    m_MaxSize: 24
-    m_Alignment: 4
-    m_AlignByGeometry: 0
-    m_RichText: 0
-    m_HorizontalOverflow: 0
-    m_VerticalOverflow: 1
-    m_LineSpacing: 1
-  m_Text: "×1"
+  m_text: "×1"
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 2a0762f302335b8db079b20f46c8bd18, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 2a0762f302335b8db079b20f46c8bd18, type: 2}
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4280297509
+  m_fontColor: {r: 0.145098, g: 0.156863, b: 0.12549, a: 1}
+  m_fontSize: 24
+  m_fontSizeBase: 24
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 10
+  m_fontSizeMax: 24
+  m_fontStyle: 0
+  m_HorizontalAlignment: 2
+  m_VerticalAlignment: 512
+  m_textAlignment: 65535
+  m_enableWordWrapping: 1
+  m_enableKerning: 1
+  m_isRichText: 0
+  m_isOrthographic: 1
+  m_overflowMode: 0
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_pageToDisplay: 1
+  m_hasFontAssetChanged: 0
 --- !u!1 &1054
 GameObject:
   m_ObjectHideFlags: 0
@@ -1550,7 +1598,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1059}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5f7201a12d95ffc409449d95f23cf332, type: 3}
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
   m_Name:
   m_EditorClassIdentifier:
   m_Material: {fileID: 0}
@@ -1561,20 +1609,32 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_FontData:
-    m_Font: {fileID: 12800000, guid: 9445790dc13a56b185be05af7149d1ad, type: 3}
-    m_FontSize: 24
-    m_FontStyle: 0
-    m_BestFit: 0
-    m_MinSize: 10
-    m_MaxSize: 24
-    m_Alignment: 4
-    m_AlignByGeometry: 0
-    m_RichText: 0
-    m_HorizontalOverflow: 0
-    m_VerticalOverflow: 1
-    m_LineSpacing: 1
-  m_Text: "Рестарт"
+  m_text: "Рестарт"
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 2a0762f302335b8db079b20f46c8bd18, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 2a0762f302335b8db079b20f46c8bd18, type: 2}
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4280297509
+  m_fontColor: {r: 0.145098, g: 0.156863, b: 0.12549, a: 1}
+  m_fontSize: 24
+  m_fontSizeBase: 24
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 10
+  m_fontSizeMax: 24
+  m_fontStyle: 0
+  m_HorizontalAlignment: 2
+  m_VerticalAlignment: 512
+  m_textAlignment: 65535
+  m_enableWordWrapping: 1
+  m_enableKerning: 1
+  m_isRichText: 0
+  m_isOrthographic: 1
+  m_overflowMode: 0
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_pageToDisplay: 1
+  m_hasFontAssetChanged: 0
 --- !u!1 &1063
 GameObject:
   m_ObjectHideFlags: 0
@@ -1764,7 +1824,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1068}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5f7201a12d95ffc409449d95f23cf332, type: 3}
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
   m_Name:
   m_EditorClassIdentifier:
   m_Material: {fileID: 0}
@@ -1775,20 +1835,32 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_FontData:
-    m_Font: {fileID: 12800000, guid: 9445790dc13a56b185be05af7149d1ad, type: 3}
-    m_FontSize: 24
-    m_FontStyle: 0
-    m_BestFit: 0
-    m_MinSize: 10
-    m_MaxSize: 24
-    m_Alignment: 4
-    m_AlignByGeometry: 0
-    m_RichText: 0
-    m_HorizontalOverflow: 0
-    m_VerticalOverflow: 1
-    m_LineSpacing: 1
-  m_Text: "Звук вкл"
+  m_text: "Звук вкл"
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 2a0762f302335b8db079b20f46c8bd18, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 2a0762f302335b8db079b20f46c8bd18, type: 2}
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4280297509
+  m_fontColor: {r: 0.145098, g: 0.156863, b: 0.12549, a: 1}
+  m_fontSize: 24
+  m_fontSizeBase: 24
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 10
+  m_fontSizeMax: 24
+  m_fontStyle: 0
+  m_HorizontalAlignment: 2
+  m_VerticalAlignment: 512
+  m_textAlignment: 65535
+  m_enableWordWrapping: 1
+  m_enableKerning: 1
+  m_isRichText: 0
+  m_isOrthographic: 1
+  m_overflowMode: 0
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_pageToDisplay: 1
+  m_hasFontAssetChanged: 0
 --- !u!1 &1072
 GameObject:
   m_ObjectHideFlags: 0
@@ -2229,7 +2301,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1092}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5f7201a12d95ffc409449d95f23cf332, type: 3}
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
   m_Name:
   m_EditorClassIdentifier:
   m_Material: {fileID: 0}
@@ -2240,20 +2312,32 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_FontData:
-    m_Font: {fileID: 12800000, guid: 697814fcf6f251e7ac9eb3f3bb54633f, type: 3}
-    m_FontSize: 27
-    m_FontStyle: 0
-    m_BestFit: 0
-    m_MinSize: 10
-    m_MaxSize: 27
-    m_Alignment: 3
-    m_AlignByGeometry: 0
-    m_RichText: 0
-    m_HorizontalOverflow: 0
-    m_VerticalOverflow: 1
-    m_LineSpacing: 1
-  m_Text: "Зерно"
+  m_text: "Зерно"
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 307b627a93565205a7cbb5dee65d6fe3, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 307b627a93565205a7cbb5dee65d6fe3, type: 2}
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4283259733
+  m_fontColor: {r: 0.333333, g: 0.356863, b: 0.301961, a: 1}
+  m_fontSize: 27
+  m_fontSizeBase: 27
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 10
+  m_fontSizeMax: 27
+  m_fontStyle: 0
+  m_HorizontalAlignment: 1
+  m_VerticalAlignment: 512
+  m_textAlignment: 65535
+  m_enableWordWrapping: 1
+  m_enableKerning: 1
+  m_isRichText: 0
+  m_isOrthographic: 1
+  m_overflowMode: 0
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_pageToDisplay: 1
+  m_hasFontAssetChanged: 0
 --- !u!1 &1096
 GameObject:
   m_ObjectHideFlags: 0
@@ -2309,7 +2393,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1096}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5f7201a12d95ffc409449d95f23cf332, type: 3}
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
   m_Name:
   m_EditorClassIdentifier:
   m_Material: {fileID: 0}
@@ -2320,20 +2404,32 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_FontData:
-    m_Font: {fileID: 12800000, guid: 9445790dc13a56b185be05af7149d1ad, type: 3}
-    m_FontSize: 57
-    m_FontStyle: 0
-    m_BestFit: 0
-    m_MinSize: 10
-    m_MaxSize: 57
-    m_Alignment: 3
-    m_AlignByGeometry: 0
-    m_RichText: 0
-    m_HorizontalOverflow: 0
-    m_VerticalOverflow: 1
-    m_LineSpacing: 1
-  m_Text: "24"
+  m_text: "24"
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 2a0762f302335b8db079b20f46c8bd18, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 2a0762f302335b8db079b20f46c8bd18, type: 2}
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4280297509
+  m_fontColor: {r: 0.145098, g: 0.156863, b: 0.12549, a: 1}
+  m_fontSize: 57
+  m_fontSizeBase: 57
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 10
+  m_fontSizeMax: 57
+  m_fontStyle: 0
+  m_HorizontalAlignment: 1
+  m_VerticalAlignment: 512
+  m_textAlignment: 65535
+  m_enableWordWrapping: 1
+  m_enableKerning: 1
+  m_isRichText: 0
+  m_isOrthographic: 1
+  m_overflowMode: 0
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_pageToDisplay: 1
+  m_hasFontAssetChanged: 0
 --- !u!1 &1100
 GameObject:
   m_ObjectHideFlags: 0
@@ -2698,7 +2794,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1116}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5f7201a12d95ffc409449d95f23cf332, type: 3}
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
   m_Name:
   m_EditorClassIdentifier:
   m_Material: {fileID: 0}
@@ -2709,20 +2805,32 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_FontData:
-    m_Font: {fileID: 12800000, guid: 697814fcf6f251e7ac9eb3f3bb54633f, type: 3}
-    m_FontSize: 27
-    m_FontStyle: 0
-    m_BestFit: 0
-    m_MinSize: 10
-    m_MaxSize: 27
-    m_Alignment: 3
-    m_AlignByGeometry: 0
-    m_RichText: 0
-    m_HorizontalOverflow: 0
-    m_VerticalOverflow: 1
-    m_LineSpacing: 1
-  m_Text: "Крестьяне"
+  m_text: "Крестьяне"
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 307b627a93565205a7cbb5dee65d6fe3, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 307b627a93565205a7cbb5dee65d6fe3, type: 2}
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4283259733
+  m_fontColor: {r: 0.333333, g: 0.356863, b: 0.301961, a: 1}
+  m_fontSize: 27
+  m_fontSizeBase: 27
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 10
+  m_fontSizeMax: 27
+  m_fontStyle: 0
+  m_HorizontalAlignment: 1
+  m_VerticalAlignment: 512
+  m_textAlignment: 65535
+  m_enableWordWrapping: 1
+  m_enableKerning: 1
+  m_isRichText: 0
+  m_isOrthographic: 1
+  m_overflowMode: 0
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_pageToDisplay: 1
+  m_hasFontAssetChanged: 0
 --- !u!1 &1120
 GameObject:
   m_ObjectHideFlags: 0
@@ -2778,7 +2886,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1120}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5f7201a12d95ffc409449d95f23cf332, type: 3}
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
   m_Name:
   m_EditorClassIdentifier:
   m_Material: {fileID: 0}
@@ -2789,20 +2897,32 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_FontData:
-    m_Font: {fileID: 12800000, guid: 9445790dc13a56b185be05af7149d1ad, type: 3}
-    m_FontSize: 57
-    m_FontStyle: 0
-    m_BestFit: 0
-    m_MinSize: 10
-    m_MaxSize: 57
-    m_Alignment: 3
-    m_AlignByGeometry: 0
-    m_RichText: 0
-    m_HorizontalOverflow: 0
-    m_VerticalOverflow: 1
-    m_LineSpacing: 1
-  m_Text: "4"
+  m_text: "4"
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 2a0762f302335b8db079b20f46c8bd18, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 2a0762f302335b8db079b20f46c8bd18, type: 2}
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4280297509
+  m_fontColor: {r: 0.145098, g: 0.156863, b: 0.12549, a: 1}
+  m_fontSize: 57
+  m_fontSizeBase: 57
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 10
+  m_fontSizeMax: 57
+  m_fontStyle: 0
+  m_HorizontalAlignment: 1
+  m_VerticalAlignment: 512
+  m_textAlignment: 65535
+  m_enableWordWrapping: 1
+  m_enableKerning: 1
+  m_isRichText: 0
+  m_isOrthographic: 1
+  m_overflowMode: 0
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_pageToDisplay: 1
+  m_hasFontAssetChanged: 0
 --- !u!1 &1124
 GameObject:
   m_ObjectHideFlags: 0
@@ -3167,7 +3287,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1140}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5f7201a12d95ffc409449d95f23cf332, type: 3}
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
   m_Name:
   m_EditorClassIdentifier:
   m_Material: {fileID: 0}
@@ -3178,20 +3298,32 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_FontData:
-    m_Font: {fileID: 12800000, guid: 697814fcf6f251e7ac9eb3f3bb54633f, type: 3}
-    m_FontSize: 27
-    m_FontStyle: 0
-    m_BestFit: 0
-    m_MinSize: 10
-    m_MaxSize: 27
-    m_Alignment: 3
-    m_AlignByGeometry: 0
-    m_RichText: 0
-    m_HorizontalOverflow: 0
-    m_VerticalOverflow: 1
-    m_LineSpacing: 1
-  m_Text: "Воины"
+  m_text: "Воины"
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 307b627a93565205a7cbb5dee65d6fe3, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 307b627a93565205a7cbb5dee65d6fe3, type: 2}
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4283259733
+  m_fontColor: {r: 0.333333, g: 0.356863, b: 0.301961, a: 1}
+  m_fontSize: 27
+  m_fontSizeBase: 27
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 10
+  m_fontSizeMax: 27
+  m_fontStyle: 0
+  m_HorizontalAlignment: 1
+  m_VerticalAlignment: 512
+  m_textAlignment: 65535
+  m_enableWordWrapping: 1
+  m_enableKerning: 1
+  m_isRichText: 0
+  m_isOrthographic: 1
+  m_overflowMode: 0
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_pageToDisplay: 1
+  m_hasFontAssetChanged: 0
 --- !u!1 &1144
 GameObject:
   m_ObjectHideFlags: 0
@@ -3247,7 +3379,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1144}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5f7201a12d95ffc409449d95f23cf332, type: 3}
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
   m_Name:
   m_EditorClassIdentifier:
   m_Material: {fileID: 0}
@@ -3258,20 +3390,32 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_FontData:
-    m_Font: {fileID: 12800000, guid: 9445790dc13a56b185be05af7149d1ad, type: 3}
-    m_FontSize: 57
-    m_FontStyle: 0
-    m_BestFit: 0
-    m_MinSize: 10
-    m_MaxSize: 57
-    m_Alignment: 3
-    m_AlignByGeometry: 0
-    m_RichText: 0
-    m_HorizontalOverflow: 0
-    m_VerticalOverflow: 1
-    m_LineSpacing: 1
-  m_Text: "3"
+  m_text: "3"
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 2a0762f302335b8db079b20f46c8bd18, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 2a0762f302335b8db079b20f46c8bd18, type: 2}
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4280297509
+  m_fontColor: {r: 0.145098, g: 0.156863, b: 0.12549, a: 1}
+  m_fontSize: 57
+  m_fontSizeBase: 57
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 10
+  m_fontSizeMax: 57
+  m_fontStyle: 0
+  m_HorizontalAlignment: 1
+  m_VerticalAlignment: 512
+  m_textAlignment: 65535
+  m_enableWordWrapping: 1
+  m_enableKerning: 1
+  m_isRichText: 0
+  m_isOrthographic: 1
+  m_overflowMode: 0
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_pageToDisplay: 1
+  m_hasFontAssetChanged: 0
 --- !u!1 &1148
 GameObject:
   m_ObjectHideFlags: 0
@@ -3490,7 +3634,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1156}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5f7201a12d95ffc409449d95f23cf332, type: 3}
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
   m_Name:
   m_EditorClassIdentifier:
   m_Material: {fileID: 0}
@@ -3501,20 +3645,32 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_FontData:
-    m_Font: {fileID: 12800000, guid: 9445790dc13a56b185be05af7149d1ad, type: 3}
-    m_FontSize: 52
-    m_FontStyle: 0
-    m_BestFit: 0
-    m_MinSize: 10
-    m_MaxSize: 52
-    m_Alignment: 3
-    m_AlignByGeometry: 0
-    m_RichText: 0
-    m_HorizontalOverflow: 0
-    m_VerticalOverflow: 1
-    m_LineSpacing: 1
-  m_Text: "Сутки 1"
+  m_text: "Сутки 1"
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 2a0762f302335b8db079b20f46c8bd18, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 2a0762f302335b8db079b20f46c8bd18, type: 2}
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4280297509
+  m_fontColor: {r: 0.145098, g: 0.156863, b: 0.12549, a: 1}
+  m_fontSize: 52
+  m_fontSizeBase: 52
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 10
+  m_fontSizeMax: 52
+  m_fontStyle: 0
+  m_HorizontalAlignment: 1
+  m_VerticalAlignment: 512
+  m_textAlignment: 65535
+  m_enableWordWrapping: 1
+  m_enableKerning: 1
+  m_isRichText: 0
+  m_isOrthographic: 1
+  m_overflowMode: 0
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_pageToDisplay: 1
+  m_hasFontAssetChanged: 0
 --- !u!1 &1160
 GameObject:
   m_ObjectHideFlags: 0
@@ -3570,7 +3726,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1160}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5f7201a12d95ffc409449d95f23cf332, type: 3}
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
   m_Name:
   m_EditorClassIdentifier:
   m_Material: {fileID: 0}
@@ -3581,20 +3737,32 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_FontData:
-    m_Font: {fileID: 12800000, guid: 9445790dc13a56b185be05af7149d1ad, type: 3}
-    m_FontSize: 34
-    m_FontStyle: 0
-    m_BestFit: 0
-    m_MinSize: 10
-    m_MaxSize: 34
-    m_Alignment: 5
-    m_AlignByGeometry: 0
-    m_RichText: 0
-    m_HorizontalOverflow: 0
-    m_VerticalOverflow: 1
-    m_LineSpacing: 1
-  m_Text: "00:30"
+  m_text: "00:30"
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 2a0762f302335b8db079b20f46c8bd18, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 2a0762f302335b8db079b20f46c8bd18, type: 2}
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4282999372
+  m_fontColor: {r: 0.298039, g: 0.384314, b: 0.286275, a: 1}
+  m_fontSize: 34
+  m_fontSizeBase: 34
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 10
+  m_fontSizeMax: 34
+  m_fontStyle: 0
+  m_HorizontalAlignment: 4
+  m_VerticalAlignment: 512
+  m_textAlignment: 65535
+  m_enableWordWrapping: 1
+  m_enableKerning: 1
+  m_isRichText: 0
+  m_isOrthographic: 1
+  m_overflowMode: 0
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_pageToDisplay: 1
+  m_hasFontAssetChanged: 0
 --- !u!1 &1164
 GameObject:
   m_ObjectHideFlags: 0
@@ -3803,7 +3971,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1172}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5f7201a12d95ffc409449d95f23cf332, type: 3}
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
   m_Name:
   m_EditorClassIdentifier:
   m_Material: {fileID: 0}
@@ -3814,20 +3982,32 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_FontData:
-    m_Font: {fileID: 12800000, guid: 697814fcf6f251e7ac9eb3f3bb54633f, type: 3}
-    m_FontSize: 26
-    m_FontStyle: 0
-    m_BestFit: 0
-    m_MinSize: 10
-    m_MaxSize: 26
-    m_Alignment: 3
-    m_AlignByGeometry: 0
-    m_RichText: 0
-    m_HorizontalOverflow: 0
-    m_VerticalOverflow: 1
-    m_LineSpacing: 1
-  m_Text: "Урожай и питание учитываются в конце суток"
+  m_text: "Урожай и питание учитываются в конце суток"
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 307b627a93565205a7cbb5dee65d6fe3, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 307b627a93565205a7cbb5dee65d6fe3, type: 2}
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4283259733
+  m_fontColor: {r: 0.333333, g: 0.356863, b: 0.301961, a: 1}
+  m_fontSize: 26
+  m_fontSizeBase: 26
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 10
+  m_fontSizeMax: 26
+  m_fontStyle: 0
+  m_HorizontalAlignment: 1
+  m_VerticalAlignment: 512
+  m_textAlignment: 65535
+  m_enableWordWrapping: 1
+  m_enableKerning: 1
+  m_isRichText: 0
+  m_isOrthographic: 1
+  m_overflowMode: 0
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_pageToDisplay: 1
+  m_hasFontAssetChanged: 0
 --- !u!1 &1176
 GameObject:
   m_ObjectHideFlags: 0
@@ -3959,7 +4139,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1180}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5f7201a12d95ffc409449d95f23cf332, type: 3}
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
   m_Name:
   m_EditorClassIdentifier:
   m_Material: {fileID: 0}
@@ -3970,20 +4150,32 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_FontData:
-    m_Font: {fileID: 12800000, guid: 9445790dc13a56b185be05af7149d1ad, type: 3}
-    m_FontSize: 31
-    m_FontStyle: 0
-    m_BestFit: 0
-    m_MinSize: 10
-    m_MaxSize: 31
-    m_Alignment: 3
-    m_AlignByGeometry: 0
-    m_RichText: 0
-    m_HorizontalOverflow: 0
-    m_VerticalOverflow: 1
-    m_LineSpacing: 1
-  m_Text: "Набеги отбиты"
+  m_text: "Набеги отбиты"
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 2a0762f302335b8db079b20f46c8bd18, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 2a0762f302335b8db079b20f46c8bd18, type: 2}
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4280297509
+  m_fontColor: {r: 0.145098, g: 0.156863, b: 0.12549, a: 1}
+  m_fontSize: 31
+  m_fontSizeBase: 31
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 10
+  m_fontSizeMax: 31
+  m_fontStyle: 0
+  m_HorizontalAlignment: 1
+  m_VerticalAlignment: 512
+  m_textAlignment: 65535
+  m_enableWordWrapping: 1
+  m_enableKerning: 1
+  m_isRichText: 0
+  m_isOrthographic: 1
+  m_overflowMode: 0
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_pageToDisplay: 1
+  m_hasFontAssetChanged: 0
 --- !u!1 &1184
 GameObject:
   m_ObjectHideFlags: 0
@@ -4039,7 +4231,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1184}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5f7201a12d95ffc409449d95f23cf332, type: 3}
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
   m_Name:
   m_EditorClassIdentifier:
   m_Material: {fileID: 0}
@@ -4050,20 +4242,32 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_FontData:
-    m_Font: {fileID: 12800000, guid: 9445790dc13a56b185be05af7149d1ad, type: 3}
-    m_FontSize: 45
-    m_FontStyle: 0
-    m_BestFit: 0
-    m_MinSize: 10
-    m_MaxSize: 45
-    m_Alignment: 5
-    m_AlignByGeometry: 0
-    m_RichText: 0
-    m_HorizontalOverflow: 0
-    m_VerticalOverflow: 1
-    m_LineSpacing: 1
-  m_Text: "0 из 10"
+  m_text: "0 из 10"
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 2a0762f302335b8db079b20f46c8bd18, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 2a0762f302335b8db079b20f46c8bd18, type: 2}
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4280297509
+  m_fontColor: {r: 0.145098, g: 0.156863, b: 0.12549, a: 1}
+  m_fontSize: 45
+  m_fontSizeBase: 45
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 10
+  m_fontSizeMax: 45
+  m_fontStyle: 0
+  m_HorizontalAlignment: 4
+  m_VerticalAlignment: 512
+  m_textAlignment: 65535
+  m_enableWordWrapping: 1
+  m_enableKerning: 1
+  m_isRichText: 0
+  m_isOrthographic: 1
+  m_overflowMode: 0
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_pageToDisplay: 1
+  m_hasFontAssetChanged: 0
 --- !u!1 &1188
 GameObject:
   m_ObjectHideFlags: 0
@@ -4274,7 +4478,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1196}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5f7201a12d95ffc409449d95f23cf332, type: 3}
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
   m_Name:
   m_EditorClassIdentifier:
   m_Material: {fileID: 0}
@@ -4285,20 +4489,32 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_FontData:
-    m_Font: {fileID: 12800000, guid: 9445790dc13a56b185be05af7149d1ad, type: 3}
-    m_FontSize: 33
-    m_FontStyle: 0
-    m_BestFit: 0
-    m_MinSize: 10
-    m_MaxSize: 33
-    m_Alignment: 3
-    m_AlignByGeometry: 0
-    m_RichText: 0
-    m_HorizontalOverflow: 0
-    m_VerticalOverflow: 1
-    m_LineSpacing: 1
-  m_Text: "Первый набег через 3 цикла"
+  m_text: "Первый набег через 3 цикла"
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 2a0762f302335b8db079b20f46c8bd18, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 2a0762f302335b8db079b20f46c8bd18, type: 2}
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4281153139
+  m_fontColor: {r: 0.45098, g: 0.211765, b: 0.176471, a: 1}
+  m_fontSize: 33
+  m_fontSizeBase: 33
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 10
+  m_fontSizeMax: 33
+  m_fontStyle: 0
+  m_HorizontalAlignment: 1
+  m_VerticalAlignment: 512
+  m_textAlignment: 65535
+  m_enableWordWrapping: 1
+  m_enableKerning: 1
+  m_isRichText: 0
+  m_isOrthographic: 1
+  m_overflowMode: 0
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_pageToDisplay: 1
+  m_hasFontAssetChanged: 0
 --- !u!1 &1200
 GameObject:
   m_ObjectHideFlags: 0
@@ -4354,7 +4570,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1200}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5f7201a12d95ffc409449d95f23cf332, type: 3}
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
   m_Name:
   m_EditorClassIdentifier:
   m_Material: {fileID: 0}
@@ -4365,20 +4581,32 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_FontData:
-    m_Font: {fileID: 12800000, guid: 697814fcf6f251e7ac9eb3f3bb54633f, type: 3}
-    m_FontSize: 23
-    m_FontStyle: 0
-    m_BestFit: 0
-    m_MinSize: 10
-    m_MaxSize: 23
-    m_Alignment: 3
-    m_AlignByGeometry: 0
-    m_RichText: 0
-    m_HorizontalOverflow: 0
-    m_VerticalOverflow: 1
-    m_LineSpacing: 1
-  m_Text: "До проверки  ·  00:30"
+  m_text: "До проверки  ·  00:30"
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 307b627a93565205a7cbb5dee65d6fe3, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 307b627a93565205a7cbb5dee65d6fe3, type: 2}
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4281679450
+  m_fontColor: {r: 0.352941, g: 0.243137, b: 0.207843, a: 1}
+  m_fontSize: 23
+  m_fontSizeBase: 23
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 10
+  m_fontSizeMax: 23
+  m_fontStyle: 0
+  m_HorizontalAlignment: 1
+  m_VerticalAlignment: 512
+  m_textAlignment: 65535
+  m_enableWordWrapping: 1
+  m_enableKerning: 1
+  m_isRichText: 0
+  m_isOrthographic: 1
+  m_overflowMode: 0
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_pageToDisplay: 1
+  m_hasFontAssetChanged: 0
 --- !u!1 &1204
 GameObject:
   m_ObjectHideFlags: 0
@@ -4434,7 +4662,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1204}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5f7201a12d95ffc409449d95f23cf332, type: 3}
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
   m_Name:
   m_EditorClassIdentifier:
   m_Material: {fileID: 0}
@@ -4445,20 +4673,32 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_FontData:
-    m_Font: {fileID: 12800000, guid: 9445790dc13a56b185be05af7149d1ad, type: 3}
-    m_FontSize: 23
-    m_FontStyle: 0
-    m_BestFit: 0
-    m_MinSize: 10
-    m_MaxSize: 23
-    m_Alignment: 3
-    m_AlignByGeometry: 0
-    m_RichText: 0
-    m_HorizontalOverflow: 0
-    m_VerticalOverflow: 1
-    m_LineSpacing: 1
-  m_Text: "Последний бой"
+  m_text: "Последний бой"
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 2a0762f302335b8db079b20f46c8bd18, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 2a0762f302335b8db079b20f46c8bd18, type: 2}
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4283259733
+  m_fontColor: {r: 0.333333, g: 0.356863, b: 0.301961, a: 1}
+  m_fontSize: 23
+  m_fontSizeBase: 23
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 10
+  m_fontSizeMax: 23
+  m_fontStyle: 0
+  m_HorizontalAlignment: 1
+  m_VerticalAlignment: 512
+  m_textAlignment: 65535
+  m_enableWordWrapping: 1
+  m_enableKerning: 1
+  m_isRichText: 0
+  m_isOrthographic: 1
+  m_overflowMode: 0
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_pageToDisplay: 1
+  m_hasFontAssetChanged: 0
 --- !u!1 &1208
 GameObject:
   m_ObjectHideFlags: 0
@@ -4591,7 +4831,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1212}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5f7201a12d95ffc409449d95f23cf332, type: 3}
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
   m_Name:
   m_EditorClassIdentifier:
   m_Material: {fileID: 0}
@@ -4602,20 +4842,32 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_FontData:
-    m_Font: {fileID: 12800000, guid: 697814fcf6f251e7ac9eb3f3bb54633f, type: 3}
-    m_FontSize: 26
-    m_FontStyle: 0
-    m_BestFit: 0
-    m_MinSize: 10
-    m_MaxSize: 26
-    m_Alignment: 3
-    m_AlignByGeometry: 0
-    m_RichText: 0
-    m_HorizontalOverflow: 0
-    m_VerticalOverflow: 1
-    m_LineSpacing: 1
-  m_Text: "Поселение готовится к первому набегу"
+  m_text: "Поселение готовится к первому набегу"
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 307b627a93565205a7cbb5dee65d6fe3, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 307b627a93565205a7cbb5dee65d6fe3, type: 2}
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4280297509
+  m_fontColor: {r: 0.145098, g: 0.156863, b: 0.12549, a: 1}
+  m_fontSize: 26
+  m_fontSizeBase: 26
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 10
+  m_fontSizeMax: 26
+  m_fontStyle: 0
+  m_HorizontalAlignment: 1
+  m_VerticalAlignment: 512
+  m_textAlignment: 65535
+  m_enableWordWrapping: 1
+  m_enableKerning: 1
+  m_isRichText: 0
+  m_isOrthographic: 1
+  m_overflowMode: 0
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_pageToDisplay: 1
+  m_hasFontAssetChanged: 0
 --- !u!1 &1216
 GameObject:
   m_ObjectHideFlags: 0
@@ -4830,7 +5082,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1224}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5f7201a12d95ffc409449d95f23cf332, type: 3}
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
   m_Name:
   m_EditorClassIdentifier:
   m_Material: {fileID: 0}
@@ -4841,20 +5093,32 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_FontData:
-    m_Font: {fileID: 12800000, guid: 9445790dc13a56b185be05af7149d1ad, type: 3}
-    m_FontSize: 50
-    m_FontStyle: 0
-    m_BestFit: 0
-    m_MinSize: 10
-    m_MaxSize: 50
-    m_Alignment: 3
-    m_AlignByGeometry: 0
-    m_RichText: 0
-    m_HorizontalOverflow: 0
-    m_VerticalOverflow: 1
-    m_LineSpacing: 1
-  m_Text: "Найм"
+  m_text: "Найм"
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 2a0762f302335b8db079b20f46c8bd18, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 2a0762f302335b8db079b20f46c8bd18, type: 2}
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4280297509
+  m_fontColor: {r: 0.145098, g: 0.156863, b: 0.12549, a: 1}
+  m_fontSize: 50
+  m_fontSizeBase: 50
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 10
+  m_fontSizeMax: 50
+  m_fontStyle: 0
+  m_HorizontalAlignment: 1
+  m_VerticalAlignment: 512
+  m_textAlignment: 65535
+  m_enableWordWrapping: 1
+  m_enableKerning: 1
+  m_isRichText: 0
+  m_isOrthographic: 1
+  m_overflowMode: 0
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_pageToDisplay: 1
+  m_hasFontAssetChanged: 0
 --- !u!1 &1228
 GameObject:
   m_ObjectHideFlags: 0
@@ -5132,7 +5396,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1237}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5f7201a12d95ffc409449d95f23cf332, type: 3}
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
   m_Name:
   m_EditorClassIdentifier:
   m_Material: {fileID: 0}
@@ -5143,20 +5407,32 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_FontData:
-    m_Font: {fileID: 12800000, guid: 9445790dc13a56b185be05af7149d1ad, type: 3}
-    m_FontSize: 32
-    m_FontStyle: 0
-    m_BestFit: 0
-    m_MinSize: 10
-    m_MaxSize: 32
-    m_Alignment: 3
-    m_AlignByGeometry: 0
-    m_RichText: 0
-    m_HorizontalOverflow: 0
-    m_VerticalOverflow: 1
-    m_LineSpacing: 1
-  m_Text: "Нанять крестьянина"
+  m_text: "Нанять крестьянина"
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 2a0762f302335b8db079b20f46c8bd18, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 2a0762f302335b8db079b20f46c8bd18, type: 2}
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4280297509
+  m_fontColor: {r: 0.145098, g: 0.156863, b: 0.12549, a: 1}
+  m_fontSize: 32
+  m_fontSizeBase: 32
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 10
+  m_fontSizeMax: 32
+  m_fontStyle: 0
+  m_HorizontalAlignment: 1
+  m_VerticalAlignment: 512
+  m_textAlignment: 65535
+  m_enableWordWrapping: 1
+  m_enableKerning: 1
+  m_isRichText: 0
+  m_isOrthographic: 1
+  m_overflowMode: 0
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_pageToDisplay: 1
+  m_hasFontAssetChanged: 0
 --- !u!1 &1241
 GameObject:
   m_ObjectHideFlags: 0
@@ -5212,7 +5488,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1241}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5f7201a12d95ffc409449d95f23cf332, type: 3}
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
   m_Name:
   m_EditorClassIdentifier:
   m_Material: {fileID: 0}
@@ -5223,20 +5499,32 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_FontData:
-    m_Font: {fileID: 12800000, guid: 697814fcf6f251e7ac9eb3f3bb54633f, type: 3}
-    m_FontSize: 23
-    m_FontStyle: 0
-    m_BestFit: 0
-    m_MinSize: 10
-    m_MaxSize: 23
-    m_Alignment: 3
-    m_AlignByGeometry: 0
-    m_RichText: 0
-    m_HorizontalOverflow: 0
-    m_VerticalOverflow: 1
-    m_LineSpacing: 1
-  m_Text: "6 зерна  ·  3 с"
+  m_text: "6 зерна  ·  3 с"
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 307b627a93565205a7cbb5dee65d6fe3, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 307b627a93565205a7cbb5dee65d6fe3, type: 2}
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4283259733
+  m_fontColor: {r: 0.333333, g: 0.356863, b: 0.301961, a: 1}
+  m_fontSize: 23
+  m_fontSizeBase: 23
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 10
+  m_fontSizeMax: 23
+  m_fontStyle: 0
+  m_HorizontalAlignment: 1
+  m_VerticalAlignment: 512
+  m_textAlignment: 65535
+  m_enableWordWrapping: 1
+  m_enableKerning: 1
+  m_isRichText: 0
+  m_isOrthographic: 1
+  m_overflowMode: 0
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_pageToDisplay: 1
+  m_hasFontAssetChanged: 0
 --- !u!1 &1245
 GameObject:
   m_ObjectHideFlags: 0
@@ -5292,7 +5580,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1245}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5f7201a12d95ffc409449d95f23cf332, type: 3}
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
   m_Name:
   m_EditorClassIdentifier:
   m_Material: {fileID: 0}
@@ -5303,20 +5591,32 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_FontData:
-    m_Font: {fileID: 12800000, guid: 697814fcf6f251e7ac9eb3f3bb54633f, type: 3}
-    m_FontSize: 22
-    m_FontStyle: 0
-    m_BestFit: 0
-    m_MinSize: 10
-    m_MaxSize: 22
-    m_Alignment: 5
-    m_AlignByGeometry: 0
-    m_RichText: 0
-    m_HorizontalOverflow: 0
-    m_VerticalOverflow: 1
-    m_LineSpacing: 1
-  m_Text: "Начните игру"
+  m_text: "Начните игру"
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 307b627a93565205a7cbb5dee65d6fe3, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 307b627a93565205a7cbb5dee65d6fe3, type: 2}
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4282141535
+  m_fontColor: {r: 0.372549, g: 0.294118, b: 0.235294, a: 1}
+  m_fontSize: 22
+  m_fontSizeBase: 22
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 10
+  m_fontSizeMax: 22
+  m_fontStyle: 0
+  m_HorizontalAlignment: 4
+  m_VerticalAlignment: 512
+  m_textAlignment: 65535
+  m_enableWordWrapping: 1
+  m_enableKerning: 1
+  m_isRichText: 0
+  m_isOrthographic: 1
+  m_overflowMode: 0
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_pageToDisplay: 1
+  m_hasFontAssetChanged: 0
 --- !u!1 &1249
 GameObject:
   m_ObjectHideFlags: 0
@@ -5529,7 +5829,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1255}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5f7201a12d95ffc409449d95f23cf332, type: 3}
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
   m_Name:
   m_EditorClassIdentifier:
   m_Material: {fileID: 0}
@@ -5540,20 +5840,32 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_FontData:
-    m_Font: {fileID: 12800000, guid: 9445790dc13a56b185be05af7149d1ad, type: 3}
-    m_FontSize: 32
-    m_FontStyle: 0
-    m_BestFit: 0
-    m_MinSize: 10
-    m_MaxSize: 32
-    m_Alignment: 3
-    m_AlignByGeometry: 0
-    m_RichText: 0
-    m_HorizontalOverflow: 0
-    m_VerticalOverflow: 1
-    m_LineSpacing: 1
-  m_Text: "Нанять воина"
+  m_text: "Нанять воина"
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 2a0762f302335b8db079b20f46c8bd18, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 2a0762f302335b8db079b20f46c8bd18, type: 2}
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4280297509
+  m_fontColor: {r: 0.145098, g: 0.156863, b: 0.12549, a: 1}
+  m_fontSize: 32
+  m_fontSizeBase: 32
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 10
+  m_fontSizeMax: 32
+  m_fontStyle: 0
+  m_HorizontalAlignment: 1
+  m_VerticalAlignment: 512
+  m_textAlignment: 65535
+  m_enableWordWrapping: 1
+  m_enableKerning: 1
+  m_isRichText: 0
+  m_isOrthographic: 1
+  m_overflowMode: 0
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_pageToDisplay: 1
+  m_hasFontAssetChanged: 0
 --- !u!1 &1259
 GameObject:
   m_ObjectHideFlags: 0
@@ -5609,7 +5921,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1259}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5f7201a12d95ffc409449d95f23cf332, type: 3}
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
   m_Name:
   m_EditorClassIdentifier:
   m_Material: {fileID: 0}
@@ -5620,20 +5932,32 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_FontData:
-    m_Font: {fileID: 12800000, guid: 697814fcf6f251e7ac9eb3f3bb54633f, type: 3}
-    m_FontSize: 23
-    m_FontStyle: 0
-    m_BestFit: 0
-    m_MinSize: 10
-    m_MaxSize: 23
-    m_Alignment: 3
-    m_AlignByGeometry: 0
-    m_RichText: 0
-    m_HorizontalOverflow: 0
-    m_VerticalOverflow: 1
-    m_LineSpacing: 1
-  m_Text: "6 зерна  ·  2,5 с"
+  m_text: "6 зерна  ·  2,5 с"
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 307b627a93565205a7cbb5dee65d6fe3, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 307b627a93565205a7cbb5dee65d6fe3, type: 2}
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4283259733
+  m_fontColor: {r: 0.333333, g: 0.356863, b: 0.301961, a: 1}
+  m_fontSize: 23
+  m_fontSizeBase: 23
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 10
+  m_fontSizeMax: 23
+  m_fontStyle: 0
+  m_HorizontalAlignment: 1
+  m_VerticalAlignment: 512
+  m_textAlignment: 65535
+  m_enableWordWrapping: 1
+  m_enableKerning: 1
+  m_isRichText: 0
+  m_isOrthographic: 1
+  m_overflowMode: 0
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_pageToDisplay: 1
+  m_hasFontAssetChanged: 0
 --- !u!1 &1263
 GameObject:
   m_ObjectHideFlags: 0
@@ -5689,7 +6013,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1263}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5f7201a12d95ffc409449d95f23cf332, type: 3}
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
   m_Name:
   m_EditorClassIdentifier:
   m_Material: {fileID: 0}
@@ -5700,20 +6024,32 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_FontData:
-    m_Font: {fileID: 12800000, guid: 697814fcf6f251e7ac9eb3f3bb54633f, type: 3}
-    m_FontSize: 22
-    m_FontStyle: 0
-    m_BestFit: 0
-    m_MinSize: 10
-    m_MaxSize: 22
-    m_Alignment: 5
-    m_AlignByGeometry: 0
-    m_RichText: 0
-    m_HorizontalOverflow: 0
-    m_VerticalOverflow: 1
-    m_LineSpacing: 1
-  m_Text: "Начните игру"
+  m_text: "Начните игру"
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 307b627a93565205a7cbb5dee65d6fe3, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 307b627a93565205a7cbb5dee65d6fe3, type: 2}
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4282141535
+  m_fontColor: {r: 0.372549, g: 0.294118, b: 0.235294, a: 1}
+  m_fontSize: 22
+  m_fontSizeBase: 22
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 10
+  m_fontSizeMax: 22
+  m_fontStyle: 0
+  m_HorizontalAlignment: 4
+  m_VerticalAlignment: 512
+  m_textAlignment: 65535
+  m_enableWordWrapping: 1
+  m_enableKerning: 1
+  m_isRichText: 0
+  m_isOrthographic: 1
+  m_overflowMode: 0
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_pageToDisplay: 1
+  m_hasFontAssetChanged: 0
 --- !u!1 &1267
 GameObject:
   m_ObjectHideFlags: 0
@@ -5845,7 +6181,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1271}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5f7201a12d95ffc409449d95f23cf332, type: 3}
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
   m_Name:
   m_EditorClassIdentifier:
   m_Material: {fileID: 0}
@@ -5856,20 +6192,32 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_FontData:
-    m_Font: {fileID: 12800000, guid: 9445790dc13a56b185be05af7149d1ad, type: 3}
-    m_FontSize: 23
-    m_FontStyle: 0
-    m_BestFit: 0
-    m_MinSize: 10
-    m_MaxSize: 23
-    m_Alignment: 3
-    m_AlignByGeometry: 0
-    m_RichText: 0
-    m_HorizontalOverflow: 0
-    m_VerticalOverflow: 1
-    m_LineSpacing: 1
-  m_Text: "Состояние найма"
+  m_text: "Состояние найма"
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 2a0762f302335b8db079b20f46c8bd18, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 2a0762f302335b8db079b20f46c8bd18, type: 2}
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4283259733
+  m_fontColor: {r: 0.333333, g: 0.356863, b: 0.301961, a: 1}
+  m_fontSize: 23
+  m_fontSizeBase: 23
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 10
+  m_fontSizeMax: 23
+  m_fontStyle: 0
+  m_HorizontalAlignment: 1
+  m_VerticalAlignment: 512
+  m_textAlignment: 65535
+  m_enableWordWrapping: 1
+  m_enableKerning: 1
+  m_isRichText: 0
+  m_isOrthographic: 1
+  m_overflowMode: 0
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_pageToDisplay: 1
+  m_hasFontAssetChanged: 0
 --- !u!1 &1275
 GameObject:
   m_ObjectHideFlags: 0
@@ -5925,7 +6273,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1275}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5f7201a12d95ffc409449d95f23cf332, type: 3}
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
   m_Name:
   m_EditorClassIdentifier:
   m_Material: {fileID: 0}
@@ -5936,20 +6284,32 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_FontData:
-    m_Font: {fileID: 12800000, guid: 697814fcf6f251e7ac9eb3f3bb54633f, type: 3}
-    m_FontSize: 27
-    m_FontStyle: 0
-    m_BestFit: 0
-    m_MinSize: 10
-    m_MaxSize: 27
-    m_Alignment: 3
-    m_AlignByGeometry: 0
-    m_RichText: 0
-    m_HorizontalOverflow: 0
-    m_VerticalOverflow: 1
-    m_LineSpacing: 1
-  m_Text: "Место для найма свободно"
+  m_text: "Место для найма свободно"
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 307b627a93565205a7cbb5dee65d6fe3, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 307b627a93565205a7cbb5dee65d6fe3, type: 2}
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4280297509
+  m_fontColor: {r: 0.145098, g: 0.156863, b: 0.12549, a: 1}
+  m_fontSize: 27
+  m_fontSizeBase: 27
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 10
+  m_fontSizeMax: 27
+  m_fontStyle: 0
+  m_HorizontalAlignment: 1
+  m_VerticalAlignment: 512
+  m_textAlignment: 65535
+  m_enableWordWrapping: 1
+  m_enableKerning: 1
+  m_isRichText: 0
+  m_isOrthographic: 1
+  m_overflowMode: 0
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_pageToDisplay: 1
+  m_hasFontAssetChanged: 0
 --- !u!1 &1279
 GameObject:
   m_ObjectHideFlags: 0
@@ -6394,7 +6754,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1299}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5f7201a12d95ffc409449d95f23cf332, type: 3}
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
   m_Name:
   m_EditorClassIdentifier:
   m_Material: {fileID: 0}
@@ -6405,20 +6765,32 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_FontData:
-    m_Font: {fileID: 12800000, guid: 9445790dc13a56b185be05af7149d1ad, type: 3}
-    m_FontSize: 53
-    m_FontStyle: 0
-    m_BestFit: 0
-    m_MinSize: 10
-    m_MaxSize: 53
-    m_Alignment: 3
-    m_AlignByGeometry: 0
-    m_RichText: 0
-    m_HorizontalOverflow: 0
-    m_VerticalOverflow: 1
-    m_LineSpacing: 1
-  m_Text: "Поселение устояло"
+  m_text: "Поселение устояло"
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 2a0762f302335b8db079b20f46c8bd18, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 2a0762f302335b8db079b20f46c8bd18, type: 2}
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4280297509
+  m_fontColor: {r: 0.145098, g: 0.156863, b: 0.12549, a: 1}
+  m_fontSize: 53
+  m_fontSizeBase: 53
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 10
+  m_fontSizeMax: 53
+  m_fontStyle: 0
+  m_HorizontalAlignment: 1
+  m_VerticalAlignment: 512
+  m_textAlignment: 65535
+  m_enableWordWrapping: 1
+  m_enableKerning: 1
+  m_isRichText: 0
+  m_isOrthographic: 1
+  m_overflowMode: 0
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_pageToDisplay: 1
+  m_hasFontAssetChanged: 0
 --- !u!1 &1303
 GameObject:
   m_ObjectHideFlags: 0
@@ -6474,7 +6846,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1303}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5f7201a12d95ffc409449d95f23cf332, type: 3}
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
   m_Name:
   m_EditorClassIdentifier:
   m_Material: {fileID: 0}
@@ -6485,20 +6857,32 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_FontData:
-    m_Font: {fileID: 12800000, guid: 697814fcf6f251e7ac9eb3f3bb54633f, type: 3}
-    m_FontSize: 27
-    m_FontStyle: 0
-    m_BestFit: 0
-    m_MinSize: 10
-    m_MaxSize: 27
-    m_Alignment: 3
-    m_AlignByGeometry: 0
-    m_RichText: 0
-    m_HorizontalOverflow: 0
-    m_VerticalOverflow: 1
-    m_LineSpacing: 1
-  m_Text: "Удержана последняя волна"
+  m_text: "Удержана последняя волна"
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 307b627a93565205a7cbb5dee65d6fe3, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 307b627a93565205a7cbb5dee65d6fe3, type: 2}
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4283259733
+  m_fontColor: {r: 0.333333, g: 0.356863, b: 0.301961, a: 1}
+  m_fontSize: 27
+  m_fontSizeBase: 27
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 10
+  m_fontSizeMax: 27
+  m_fontStyle: 0
+  m_HorizontalAlignment: 1
+  m_VerticalAlignment: 512
+  m_textAlignment: 65535
+  m_enableWordWrapping: 1
+  m_enableKerning: 1
+  m_isRichText: 0
+  m_isOrthographic: 1
+  m_overflowMode: 0
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_pageToDisplay: 1
+  m_hasFontAssetChanged: 0
 --- !u!1 &1307
 GameObject:
   m_ObjectHideFlags: 0
@@ -6799,7 +7183,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1319}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5f7201a12d95ffc409449d95f23cf332, type: 3}
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
   m_Name:
   m_EditorClassIdentifier:
   m_Material: {fileID: 0}
@@ -6810,20 +7194,32 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_FontData:
-    m_Font: {fileID: 12800000, guid: 697814fcf6f251e7ac9eb3f3bb54633f, type: 3}
-    m_FontSize: 26
-    m_FontStyle: 0
-    m_BestFit: 0
-    m_MinSize: 10
-    m_MaxSize: 26
-    m_Alignment: 3
-    m_AlignByGeometry: 0
-    m_RichText: 0
-    m_HorizontalOverflow: 0
-    m_VerticalOverflow: 1
-    m_LineSpacing: 1
-  m_Text: "Сутки на момент финиша"
+  m_text: "Сутки на момент финиша"
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 307b627a93565205a7cbb5dee65d6fe3, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 307b627a93565205a7cbb5dee65d6fe3, type: 2}
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4280297509
+  m_fontColor: {r: 0.145098, g: 0.156863, b: 0.12549, a: 1}
+  m_fontSize: 26
+  m_fontSizeBase: 26
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 10
+  m_fontSizeMax: 26
+  m_fontStyle: 0
+  m_HorizontalAlignment: 1
+  m_VerticalAlignment: 512
+  m_textAlignment: 65535
+  m_enableWordWrapping: 1
+  m_enableKerning: 1
+  m_isRichText: 0
+  m_isOrthographic: 1
+  m_overflowMode: 0
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_pageToDisplay: 1
+  m_hasFontAssetChanged: 0
 --- !u!1 &1323
 GameObject:
   m_ObjectHideFlags: 0
@@ -6879,7 +7275,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1323}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5f7201a12d95ffc409449d95f23cf332, type: 3}
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
   m_Name:
   m_EditorClassIdentifier:
   m_Material: {fileID: 0}
@@ -6890,20 +7286,32 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_FontData:
-    m_Font: {fileID: 12800000, guid: 9445790dc13a56b185be05af7149d1ad, type: 3}
-    m_FontSize: 28
-    m_FontStyle: 0
-    m_BestFit: 0
-    m_MinSize: 10
-    m_MaxSize: 28
-    m_Alignment: 5
-    m_AlignByGeometry: 0
-    m_RichText: 0
-    m_HorizontalOverflow: 0
-    m_VerticalOverflow: 1
-    m_LineSpacing: 1
-  m_Text: "13"
+  m_text: "13"
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 2a0762f302335b8db079b20f46c8bd18, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 2a0762f302335b8db079b20f46c8bd18, type: 2}
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4280297509
+  m_fontColor: {r: 0.145098, g: 0.156863, b: 0.12549, a: 1}
+  m_fontSize: 28
+  m_fontSizeBase: 28
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 10
+  m_fontSizeMax: 28
+  m_fontStyle: 0
+  m_HorizontalAlignment: 4
+  m_VerticalAlignment: 512
+  m_textAlignment: 65535
+  m_enableWordWrapping: 1
+  m_enableKerning: 1
+  m_isRichText: 0
+  m_isOrthographic: 1
+  m_overflowMode: 0
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_pageToDisplay: 1
+  m_hasFontAssetChanged: 0
 --- !u!1 &1327
 GameObject:
   m_ObjectHideFlags: 0
@@ -7018,7 +7426,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1330}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5f7201a12d95ffc409449d95f23cf332, type: 3}
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
   m_Name:
   m_EditorClassIdentifier:
   m_Material: {fileID: 0}
@@ -7029,20 +7437,32 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_FontData:
-    m_Font: {fileID: 12800000, guid: 697814fcf6f251e7ac9eb3f3bb54633f, type: 3}
-    m_FontSize: 26
-    m_FontStyle: 0
-    m_BestFit: 0
-    m_MinSize: 10
-    m_MaxSize: 26
-    m_Alignment: 3
-    m_AlignByGeometry: 0
-    m_RichText: 0
-    m_HorizontalOverflow: 0
-    m_VerticalOverflow: 1
-    m_LineSpacing: 1
-  m_Text: "Набеги отбиты"
+  m_text: "Набеги отбиты"
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 307b627a93565205a7cbb5dee65d6fe3, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 307b627a93565205a7cbb5dee65d6fe3, type: 2}
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4280297509
+  m_fontColor: {r: 0.145098, g: 0.156863, b: 0.12549, a: 1}
+  m_fontSize: 26
+  m_fontSizeBase: 26
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 10
+  m_fontSizeMax: 26
+  m_fontStyle: 0
+  m_HorizontalAlignment: 1
+  m_VerticalAlignment: 512
+  m_textAlignment: 65535
+  m_enableWordWrapping: 1
+  m_enableKerning: 1
+  m_isRichText: 0
+  m_isOrthographic: 1
+  m_overflowMode: 0
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_pageToDisplay: 1
+  m_hasFontAssetChanged: 0
 --- !u!1 &1334
 GameObject:
   m_ObjectHideFlags: 0
@@ -7098,7 +7518,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1334}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5f7201a12d95ffc409449d95f23cf332, type: 3}
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
   m_Name:
   m_EditorClassIdentifier:
   m_Material: {fileID: 0}
@@ -7109,20 +7529,32 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_FontData:
-    m_Font: {fileID: 12800000, guid: 9445790dc13a56b185be05af7149d1ad, type: 3}
-    m_FontSize: 28
-    m_FontStyle: 0
-    m_BestFit: 0
-    m_MinSize: 10
-    m_MaxSize: 28
-    m_Alignment: 5
-    m_AlignByGeometry: 0
-    m_RichText: 0
-    m_HorizontalOverflow: 0
-    m_VerticalOverflow: 1
-    m_LineSpacing: 1
-  m_Text: "10 из 10"
+  m_text: "10 из 10"
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 2a0762f302335b8db079b20f46c8bd18, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 2a0762f302335b8db079b20f46c8bd18, type: 2}
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4280297509
+  m_fontColor: {r: 0.145098, g: 0.156863, b: 0.12549, a: 1}
+  m_fontSize: 28
+  m_fontSizeBase: 28
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 10
+  m_fontSizeMax: 28
+  m_fontStyle: 0
+  m_HorizontalAlignment: 4
+  m_VerticalAlignment: 512
+  m_textAlignment: 65535
+  m_enableWordWrapping: 1
+  m_enableKerning: 1
+  m_isRichText: 0
+  m_isOrthographic: 1
+  m_overflowMode: 0
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_pageToDisplay: 1
+  m_hasFontAssetChanged: 0
 --- !u!1 &1338
 GameObject:
   m_ObjectHideFlags: 0
@@ -7277,7 +7709,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1343}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5f7201a12d95ffc409449d95f23cf332, type: 3}
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
   m_Name:
   m_EditorClassIdentifier:
   m_Material: {fileID: 0}
@@ -7288,20 +7720,32 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_FontData:
-    m_Font: {fileID: 12800000, guid: 697814fcf6f251e7ac9eb3f3bb54633f, type: 3}
-    m_FontSize: 26
-    m_FontStyle: 0
-    m_BestFit: 0
-    m_MinSize: 10
-    m_MaxSize: 26
-    m_Alignment: 3
-    m_AlignByGeometry: 0
-    m_RichText: 0
-    m_HorizontalOverflow: 0
-    m_VerticalOverflow: 1
-    m_LineSpacing: 1
-  m_Text: "Зерна произведено"
+  m_text: "Зерна произведено"
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 307b627a93565205a7cbb5dee65d6fe3, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 307b627a93565205a7cbb5dee65d6fe3, type: 2}
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4280297509
+  m_fontColor: {r: 0.145098, g: 0.156863, b: 0.12549, a: 1}
+  m_fontSize: 26
+  m_fontSizeBase: 26
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 10
+  m_fontSizeMax: 26
+  m_fontStyle: 0
+  m_HorizontalAlignment: 1
+  m_VerticalAlignment: 512
+  m_textAlignment: 65535
+  m_enableWordWrapping: 1
+  m_enableKerning: 1
+  m_isRichText: 0
+  m_isOrthographic: 1
+  m_overflowMode: 0
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_pageToDisplay: 1
+  m_hasFontAssetChanged: 0
 --- !u!1 &1347
 GameObject:
   m_ObjectHideFlags: 0
@@ -7357,7 +7801,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1347}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5f7201a12d95ffc409449d95f23cf332, type: 3}
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
   m_Name:
   m_EditorClassIdentifier:
   m_Material: {fileID: 0}
@@ -7368,20 +7812,32 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_FontData:
-    m_Font: {fileID: 12800000, guid: 9445790dc13a56b185be05af7149d1ad, type: 3}
-    m_FontSize: 28
-    m_FontStyle: 0
-    m_BestFit: 0
-    m_MinSize: 10
-    m_MaxSize: 28
-    m_Alignment: 5
-    m_AlignByGeometry: 0
-    m_RichText: 0
-    m_HorizontalOverflow: 0
-    m_VerticalOverflow: 1
-    m_LineSpacing: 1
-  m_Text: "868"
+  m_text: "868"
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 2a0762f302335b8db079b20f46c8bd18, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 2a0762f302335b8db079b20f46c8bd18, type: 2}
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4280297509
+  m_fontColor: {r: 0.145098, g: 0.156863, b: 0.12549, a: 1}
+  m_fontSize: 28
+  m_fontSizeBase: 28
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 10
+  m_fontSizeMax: 28
+  m_fontStyle: 0
+  m_HorizontalAlignment: 4
+  m_VerticalAlignment: 512
+  m_textAlignment: 65535
+  m_enableWordWrapping: 1
+  m_enableKerning: 1
+  m_isRichText: 0
+  m_isOrthographic: 1
+  m_overflowMode: 0
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_pageToDisplay: 1
+  m_hasFontAssetChanged: 0
 --- !u!1 &1351
 GameObject:
   m_ObjectHideFlags: 0
@@ -7496,7 +7952,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1354}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5f7201a12d95ffc409449d95f23cf332, type: 3}
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
   m_Name:
   m_EditorClassIdentifier:
   m_Material: {fileID: 0}
@@ -7507,20 +7963,32 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_FontData:
-    m_Font: {fileID: 12800000, guid: 697814fcf6f251e7ac9eb3f3bb54633f, type: 3}
-    m_FontSize: 26
-    m_FontStyle: 0
-    m_BestFit: 0
-    m_MinSize: 10
-    m_MaxSize: 26
-    m_Alignment: 3
-    m_AlignByGeometry: 0
-    m_RichText: 0
-    m_HorizontalOverflow: 0
-    m_VerticalOverflow: 1
-    m_LineSpacing: 1
-  m_Text: "Зерна потрачено на питание"
+  m_text: "Зерна потрачено на питание"
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 307b627a93565205a7cbb5dee65d6fe3, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 307b627a93565205a7cbb5dee65d6fe3, type: 2}
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4280297509
+  m_fontColor: {r: 0.145098, g: 0.156863, b: 0.12549, a: 1}
+  m_fontSize: 26
+  m_fontSizeBase: 26
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 10
+  m_fontSizeMax: 26
+  m_fontStyle: 0
+  m_HorizontalAlignment: 1
+  m_VerticalAlignment: 512
+  m_textAlignment: 65535
+  m_enableWordWrapping: 1
+  m_enableKerning: 1
+  m_isRichText: 0
+  m_isOrthographic: 1
+  m_overflowMode: 0
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_pageToDisplay: 1
+  m_hasFontAssetChanged: 0
 --- !u!1 &1358
 GameObject:
   m_ObjectHideFlags: 0
@@ -7576,7 +8044,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1358}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5f7201a12d95ffc409449d95f23cf332, type: 3}
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
   m_Name:
   m_EditorClassIdentifier:
   m_Material: {fileID: 0}
@@ -7587,20 +8055,32 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_FontData:
-    m_Font: {fileID: 12800000, guid: 9445790dc13a56b185be05af7149d1ad, type: 3}
-    m_FontSize: 28
-    m_FontStyle: 0
-    m_BestFit: 0
-    m_MinSize: 10
-    m_MaxSize: 28
-    m_Alignment: 5
-    m_AlignByGeometry: 0
-    m_RichText: 0
-    m_HorizontalOverflow: 0
-    m_VerticalOverflow: 1
-    m_LineSpacing: 1
-  m_Text: "218"
+  m_text: "218"
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 2a0762f302335b8db079b20f46c8bd18, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 2a0762f302335b8db079b20f46c8bd18, type: 2}
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4280297509
+  m_fontColor: {r: 0.145098, g: 0.156863, b: 0.12549, a: 1}
+  m_fontSize: 28
+  m_fontSizeBase: 28
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 10
+  m_fontSizeMax: 28
+  m_fontStyle: 0
+  m_HorizontalAlignment: 4
+  m_VerticalAlignment: 512
+  m_textAlignment: 65535
+  m_enableWordWrapping: 1
+  m_enableKerning: 1
+  m_isRichText: 0
+  m_isOrthographic: 1
+  m_overflowMode: 0
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_pageToDisplay: 1
+  m_hasFontAssetChanged: 0
 --- !u!1 &1362
 GameObject:
   m_ObjectHideFlags: 0
@@ -7755,7 +8235,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1367}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5f7201a12d95ffc409449d95f23cf332, type: 3}
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
   m_Name:
   m_EditorClassIdentifier:
   m_Material: {fileID: 0}
@@ -7766,20 +8246,32 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_FontData:
-    m_Font: {fileID: 12800000, guid: 697814fcf6f251e7ac9eb3f3bb54633f, type: 3}
-    m_FontSize: 26
-    m_FontStyle: 0
-    m_BestFit: 0
-    m_MinSize: 10
-    m_MaxSize: 26
-    m_Alignment: 3
-    m_AlignByGeometry: 0
-    m_RichText: 0
-    m_HorizontalOverflow: 0
-    m_VerticalOverflow: 1
-    m_LineSpacing: 1
-  m_Text: "Нанято крестьян"
+  m_text: "Нанято крестьян"
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 307b627a93565205a7cbb5dee65d6fe3, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 307b627a93565205a7cbb5dee65d6fe3, type: 2}
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4280297509
+  m_fontColor: {r: 0.145098, g: 0.156863, b: 0.12549, a: 1}
+  m_fontSize: 26
+  m_fontSizeBase: 26
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 10
+  m_fontSizeMax: 26
+  m_fontStyle: 0
+  m_HorizontalAlignment: 1
+  m_VerticalAlignment: 512
+  m_textAlignment: 65535
+  m_enableWordWrapping: 1
+  m_enableKerning: 1
+  m_isRichText: 0
+  m_isOrthographic: 1
+  m_overflowMode: 0
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_pageToDisplay: 1
+  m_hasFontAssetChanged: 0
 --- !u!1 &1371
 GameObject:
   m_ObjectHideFlags: 0
@@ -7835,7 +8327,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1371}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5f7201a12d95ffc409449d95f23cf332, type: 3}
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
   m_Name:
   m_EditorClassIdentifier:
   m_Material: {fileID: 0}
@@ -7846,20 +8338,32 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_FontData:
-    m_Font: {fileID: 12800000, guid: 9445790dc13a56b185be05af7149d1ad, type: 3}
-    m_FontSize: 28
-    m_FontStyle: 0
-    m_BestFit: 0
-    m_MinSize: 10
-    m_MaxSize: 28
-    m_Alignment: 5
-    m_AlignByGeometry: 0
-    m_RichText: 0
-    m_HorizontalOverflow: 0
-    m_VerticalOverflow: 1
-    m_LineSpacing: 1
-  m_Text: "6"
+  m_text: "6"
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 2a0762f302335b8db079b20f46c8bd18, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 2a0762f302335b8db079b20f46c8bd18, type: 2}
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4280297509
+  m_fontColor: {r: 0.145098, g: 0.156863, b: 0.12549, a: 1}
+  m_fontSize: 28
+  m_fontSizeBase: 28
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 10
+  m_fontSizeMax: 28
+  m_fontStyle: 0
+  m_HorizontalAlignment: 4
+  m_VerticalAlignment: 512
+  m_textAlignment: 65535
+  m_enableWordWrapping: 1
+  m_enableKerning: 1
+  m_isRichText: 0
+  m_isOrthographic: 1
+  m_overflowMode: 0
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_pageToDisplay: 1
+  m_hasFontAssetChanged: 0
 --- !u!1 &1375
 GameObject:
   m_ObjectHideFlags: 0
@@ -7974,7 +8478,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1378}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5f7201a12d95ffc409449d95f23cf332, type: 3}
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
   m_Name:
   m_EditorClassIdentifier:
   m_Material: {fileID: 0}
@@ -7985,20 +8489,32 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_FontData:
-    m_Font: {fileID: 12800000, guid: 697814fcf6f251e7ac9eb3f3bb54633f, type: 3}
-    m_FontSize: 26
-    m_FontStyle: 0
-    m_BestFit: 0
-    m_MinSize: 10
-    m_MaxSize: 26
-    m_Alignment: 3
-    m_AlignByGeometry: 0
-    m_RichText: 0
-    m_HorizontalOverflow: 0
-    m_VerticalOverflow: 1
-    m_LineSpacing: 1
-  m_Text: "Нанято воинов"
+  m_text: "Нанято воинов"
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 307b627a93565205a7cbb5dee65d6fe3, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 307b627a93565205a7cbb5dee65d6fe3, type: 2}
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4280297509
+  m_fontColor: {r: 0.145098, g: 0.156863, b: 0.12549, a: 1}
+  m_fontSize: 26
+  m_fontSizeBase: 26
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 10
+  m_fontSizeMax: 26
+  m_fontStyle: 0
+  m_HorizontalAlignment: 1
+  m_VerticalAlignment: 512
+  m_textAlignment: 65535
+  m_enableWordWrapping: 1
+  m_enableKerning: 1
+  m_isRichText: 0
+  m_isOrthographic: 1
+  m_overflowMode: 0
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_pageToDisplay: 1
+  m_hasFontAssetChanged: 0
 --- !u!1 &1382
 GameObject:
   m_ObjectHideFlags: 0
@@ -8054,7 +8570,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1382}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5f7201a12d95ffc409449d95f23cf332, type: 3}
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
   m_Name:
   m_EditorClassIdentifier:
   m_Material: {fileID: 0}
@@ -8065,20 +8581,32 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_FontData:
-    m_Font: {fileID: 12800000, guid: 9445790dc13a56b185be05af7149d1ad, type: 3}
-    m_FontSize: 28
-    m_FontStyle: 0
-    m_BestFit: 0
-    m_MinSize: 10
-    m_MaxSize: 28
-    m_Alignment: 5
-    m_AlignByGeometry: 0
-    m_RichText: 0
-    m_HorizontalOverflow: 0
-    m_VerticalOverflow: 1
-    m_LineSpacing: 1
-  m_Text: "55"
+  m_text: "55"
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 2a0762f302335b8db079b20f46c8bd18, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 2a0762f302335b8db079b20f46c8bd18, type: 2}
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4280297509
+  m_fontColor: {r: 0.145098, g: 0.156863, b: 0.12549, a: 1}
+  m_fontSize: 28
+  m_fontSizeBase: 28
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 10
+  m_fontSizeMax: 28
+  m_fontStyle: 0
+  m_HorizontalAlignment: 4
+  m_VerticalAlignment: 512
+  m_textAlignment: 65535
+  m_enableWordWrapping: 1
+  m_enableKerning: 1
+  m_isRichText: 0
+  m_isOrthographic: 1
+  m_overflowMode: 0
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_pageToDisplay: 1
+  m_hasFontAssetChanged: 0
 --- !u!1 &1386
 GameObject:
   m_ObjectHideFlags: 0
@@ -8233,7 +8761,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1391}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5f7201a12d95ffc409449d95f23cf332, type: 3}
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
   m_Name:
   m_EditorClassIdentifier:
   m_Material: {fileID: 0}
@@ -8244,20 +8772,32 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_FontData:
-    m_Font: {fileID: 12800000, guid: 697814fcf6f251e7ac9eb3f3bb54633f, type: 3}
-    m_FontSize: 26
-    m_FontStyle: 0
-    m_BestFit: 0
-    m_MinSize: 10
-    m_MaxSize: 26
-    m_Alignment: 3
-    m_AlignByGeometry: 0
-    m_RichText: 0
-    m_HorizontalOverflow: 0
-    m_VerticalOverflow: 1
-    m_LineSpacing: 1
-  m_Text: "Павшие воины"
+  m_text: "Павшие воины"
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 307b627a93565205a7cbb5dee65d6fe3, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 307b627a93565205a7cbb5dee65d6fe3, type: 2}
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4280297509
+  m_fontColor: {r: 0.145098, g: 0.156863, b: 0.12549, a: 1}
+  m_fontSize: 26
+  m_fontSizeBase: 26
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 10
+  m_fontSizeMax: 26
+  m_fontStyle: 0
+  m_HorizontalAlignment: 1
+  m_VerticalAlignment: 512
+  m_textAlignment: 65535
+  m_enableWordWrapping: 1
+  m_enableKerning: 1
+  m_isRichText: 0
+  m_isOrthographic: 1
+  m_overflowMode: 0
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_pageToDisplay: 1
+  m_hasFontAssetChanged: 0
 --- !u!1 &1395
 GameObject:
   m_ObjectHideFlags: 0
@@ -8313,7 +8853,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1395}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5f7201a12d95ffc409449d95f23cf332, type: 3}
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
   m_Name:
   m_EditorClassIdentifier:
   m_Material: {fileID: 0}
@@ -8324,20 +8864,32 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_FontData:
-    m_Font: {fileID: 12800000, guid: 9445790dc13a56b185be05af7149d1ad, type: 3}
-    m_FontSize: 28
-    m_FontStyle: 0
-    m_BestFit: 0
-    m_MinSize: 10
-    m_MaxSize: 28
-    m_Alignment: 5
-    m_AlignByGeometry: 0
-    m_RichText: 0
-    m_HorizontalOverflow: 0
-    m_VerticalOverflow: 1
-    m_LineSpacing: 1
-  m_Text: "55"
+  m_text: "55"
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 2a0762f302335b8db079b20f46c8bd18, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 2a0762f302335b8db079b20f46c8bd18, type: 2}
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4280297509
+  m_fontColor: {r: 0.145098, g: 0.156863, b: 0.12549, a: 1}
+  m_fontSize: 28
+  m_fontSizeBase: 28
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 10
+  m_fontSizeMax: 28
+  m_fontStyle: 0
+  m_HorizontalAlignment: 4
+  m_VerticalAlignment: 512
+  m_textAlignment: 65535
+  m_enableWordWrapping: 1
+  m_enableKerning: 1
+  m_isRichText: 0
+  m_isOrthographic: 1
+  m_overflowMode: 0
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_pageToDisplay: 1
+  m_hasFontAssetChanged: 0
 --- !u!1 &1399
 GameObject:
   m_ObjectHideFlags: 0
@@ -8527,7 +9079,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1404}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5f7201a12d95ffc409449d95f23cf332, type: 3}
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
   m_Name:
   m_EditorClassIdentifier:
   m_Material: {fileID: 0}
@@ -8538,20 +9090,32 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_FontData:
-    m_Font: {fileID: 12800000, guid: 9445790dc13a56b185be05af7149d1ad, type: 3}
-    m_FontSize: 29
-    m_FontStyle: 0
-    m_BestFit: 0
-    m_MinSize: 10
-    m_MaxSize: 29
-    m_Alignment: 4
-    m_AlignByGeometry: 0
-    m_RichText: 0
-    m_HorizontalOverflow: 0
-    m_VerticalOverflow: 1
-    m_LineSpacing: 1
-  m_Text: "Сыграть снова"
+  m_text: "Сыграть снова"
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 2a0762f302335b8db079b20f46c8bd18, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 2a0762f302335b8db079b20f46c8bd18, type: 2}
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4294245631
+  m_fontColor: {r: 1, g: 0.988235, b: 0.956863, a: 1}
+  m_fontSize: 29
+  m_fontSizeBase: 29
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 10
+  m_fontSizeMax: 29
+  m_fontStyle: 0
+  m_HorizontalAlignment: 2
+  m_VerticalAlignment: 512
+  m_textAlignment: 65535
+  m_enableWordWrapping: 1
+  m_enableKerning: 1
+  m_isRichText: 0
+  m_isOrthographic: 1
+  m_overflowMode: 0
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_pageToDisplay: 1
+  m_hasFontAssetChanged: 0
 --- !u!1 &1408
 GameObject:
   m_ObjectHideFlags: 0
@@ -8741,7 +9305,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1413}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5f7201a12d95ffc409449d95f23cf332, type: 3}
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
   m_Name:
   m_EditorClassIdentifier:
   m_Material: {fileID: 0}
@@ -8752,20 +9316,32 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_FontData:
-    m_Font: {fileID: 12800000, guid: 9445790dc13a56b185be05af7149d1ad, type: 3}
-    m_FontSize: 21
-    m_FontStyle: 0
-    m_BestFit: 0
-    m_MinSize: 10
-    m_MaxSize: 21
-    m_Alignment: 4
-    m_AlignByGeometry: 0
-    m_RichText: 0
-    m_HorizontalOverflow: 0
-    m_VerticalOverflow: 1
-    m_LineSpacing: 1
-  m_Text: "Звук вкл"
+  m_text: "Звук вкл"
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 2a0762f302335b8db079b20f46c8bd18, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 2a0762f302335b8db079b20f46c8bd18, type: 2}
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4280297509
+  m_fontColor: {r: 0.145098, g: 0.156863, b: 0.12549, a: 1}
+  m_fontSize: 21
+  m_fontSizeBase: 21
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 10
+  m_fontSizeMax: 21
+  m_fontStyle: 0
+  m_HorizontalAlignment: 2
+  m_VerticalAlignment: 512
+  m_textAlignment: 65535
+  m_enableWordWrapping: 1
+  m_enableKerning: 1
+  m_isRichText: 0
+  m_isOrthographic: 1
+  m_overflowMode: 0
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_pageToDisplay: 1
+  m_hasFontAssetChanged: 0
 --- !u!114 &1015
 MonoBehaviour:
   m_ObjectHideFlags: 0

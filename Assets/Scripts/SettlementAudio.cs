@@ -13,7 +13,7 @@ public sealed class SettlementAudio : MonoBehaviour
     [SerializeField] private AudioClip _warriorHireClip;
     [SerializeField] private AudioClip _rationsClip;
 
-    private const double EffectGap = 0.035;
+    private const double EFFECT_GAP = 0.035;
     private readonly Queue<AudioClip> _queuedClips = new Queue<AudioClip>();
     private double _nextEffectAt;
 
@@ -71,6 +71,6 @@ public sealed class SettlementAudio : MonoBehaviour
 
         AudioClip clip = _queuedClips.Dequeue();
         _audioSource.PlayOneShot(clip);
-        _nextEffectAt = AudioSettings.dspTime + clip.length + EffectGap;
+        _nextEffectAt = AudioSettings.dspTime + clip.length + EFFECT_GAP;
     }
 }
